@@ -1,0 +1,2139 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ناروین پوز | فروشگاه تخصصی دستگاه‌های پرداخت</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css" onerror="this.onerror=null;this.href='https://unpkg.com/@fortawesome/fontawesome-free@6.5.2/css/all.min.css';">
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<style>
+:root{
+  --bg-deep:#0d0821;
+  --bg-mid:#1b1046;
+  --bg-glow-1:#4c1d95;
+  --bg-glow-2:#831b6b;
+  --accent-violet:#8b5cf6;
+  --accent-violet-2:#a78bfa;
+  --accent-magenta:#ec4899;
+  --accent-gold:#fbbf24;
+  --accent-teal:#0fd6a8;
+  --accent-teal-2:#059669;
+  --accent-orange:#fb923c;
+  --accent-red:#fb5678;
+  --glass-bg:rgba(255,255,255,.055);
+  --glass-bg-hover:rgba(255,255,255,.1);
+  --glass-border:rgba(255,255,255,.13);
+  --text-dim:rgba(255,255,255,.72);
+  --text-faint:rgba(255,255,255,.5);
+  --r-sm:10px; --r-md:16px; --r-lg:26px;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:var(--font-family,'Vazirmatn'),'Tahoma',sans-serif;}
+html{scroll-behavior:smooth;}
+body{
+  background:linear-gradient(160deg,var(--bg-deep) 0%, var(--bg-mid) 45%, #150a35 100%);
+  color:#fff; min-height:100vh; overflow-x:hidden; position:relative;
+}
+::selection{background:var(--accent-violet);color:#fff;}
+::-webkit-scrollbar{width:8px;}
+::-webkit-scrollbar-thumb{background:var(--accent-violet);border-radius:10px;}
+::-webkit-scrollbar-track{background:rgba(255,255,255,.05);}
+
+/* Aurora background */
+.aurora-wrap{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none;}
+.aurora-blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:auroraDrift 22s ease-in-out infinite;}
+.blob-a{width:520px;height:520px;background:var(--bg-glow-1);top:-140px;right:-100px;animation-delay:0s;}
+.blob-b{width:460px;height:460px;background:var(--bg-glow-2);bottom:-160px;left:-120px;animation-delay:4s;}
+.blob-c{width:380px;height:380px;background:var(--accent-violet);top:40%;left:35%;opacity:.28;animation-delay:8s;}
+@keyframes auroraDrift{
+  0%,100%{transform:translate(0,0) scale(1);}
+  33%{transform:translate(40px,-30px) scale(1.12);}
+  66%{transform:translate(-30px,25px) scale(.94);}
+}
+.grain-overlay{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size:3px 3px;}
+
+.floating-circles{position:fixed;inset:0;pointer-events:none;z-index:-1;}
+.float-circle{position:absolute;border-radius:50%;background:rgba(255,255,255,.07);
+  animation:floatAnim 20s infinite linear;border:1px solid rgba(255,255,255,.05);}
+@keyframes floatAnim{
+  0%,100%{transform:translateY(0) rotate(0deg);}
+  33%{transform:translateY(-24px) rotate(120deg);}
+  66%{transform:translateY(24px) rotate(240deg);}
+}
+@keyframes fadeIn{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:translateY(0);}}
+@keyframes spin{to{transform:rotate(360deg);}}
+@keyframes pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.06);}}
+@keyframes shimmer{0%{background-position:-200% 0;}100%{background-position:200% 0;}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.in{opacity:1;transform:translateY(0);}
+
+/* Support float */
+.support-float{position:fixed;bottom:28px;left:28px;width:58px;height:58px;
+  background:linear-gradient(135deg,var(--accent-magenta),var(--accent-violet));
+  border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;
+  font-size:22px;cursor:pointer;z-index:1000;box-shadow:0 12px 30px rgba(236,72,153,.4);
+  animation:pulse 2.4s infinite;transition:.3s;}
+.support-float:hover{transform:scale(1.12) rotate(8deg);box-shadow:0 16px 40px rgba(236,72,153,.6);}
+
+/* Header */
+header{background:rgba(10,6,26,.55);backdrop-filter:blur(18px);padding:14px 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  position:sticky;top:0;z-index:1000;border-bottom:1px solid var(--glass-border);
+  box-shadow:0 8px 26px rgba(0,0,0,.28);flex-wrap:wrap;}
+.logo-container{display:flex;align-items:center;gap:13px;cursor:pointer;}
+.logo{width:48px;height:48px;border-radius:13px;object-fit:cover;border:2px solid rgba(255,255,255,.5);
+  box-shadow:0 6px 18px rgba(0,0,0,.35);transition:.35s;}
+.logo-container:hover .logo{transform:scale(1.08) rotate(-4deg);box-shadow:0 10px 26px rgba(139,92,246,.55);border-color:var(--accent-violet-2);}
+.logo-text h1{font-size:1.5rem;font-weight:800;
+  background:linear-gradient(90deg,#fff,#c9b8ff);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.logo-text p{font-size:11px;color:var(--text-faint);margin-top:2px;}
+
+.search-container{flex-grow:1;max-width:480px;position:relative;}
+.search-container input{width:100%;padding:12px 46px 12px 18px;border-radius:24px;
+  border:1px solid var(--glass-border);background:var(--glass-bg);color:#fff;font-size:15px;outline:none;
+  transition:.25s;}
+.search-container input:focus{border-color:var(--accent-violet);background:rgba(255,255,255,.09);}
+.search-container button{position:absolute;left:8px;top:50%;transform:translateY(-50%);
+  width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--accent-violet),var(--accent-magenta));
+  border:none;color:#fff;cursor:pointer;}
+.search-results{position:absolute;top:110%;right:0;left:0;background:rgba(15,9,36,.97);
+  border:1px solid var(--glass-border);border-radius:14px;margin-top:6px;max-height:320px;overflow-y:auto;
+  display:none;z-index:1001;box-shadow:0 20px 40px rgba(0,0,0,.4);}
+.search-item{padding:11px 15px;border-bottom:1px solid rgba(255,255,255,.06);cursor:pointer;transition:.2s;}
+.search-item:hover{background:rgba(255,255,255,.08);}
+
+.header-actions{display:flex;gap:10px;}
+.icon-btn{position:relative;width:46px;height:46px;border-radius:14px;border:1px solid var(--glass-border);
+  background:var(--glass-bg);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  font-size:17px;transition:.25s;}
+.icon-btn:hover{background:var(--glass-bg-hover);transform:translateY(-2px);}
+.icon-badge{position:absolute;top:-6px;left:-6px;background:linear-gradient(135deg,var(--accent-magenta),var(--accent-red));
+  color:#fff;font-size:10px;min-width:18px;height:18px;border-radius:9px;display:flex;align-items:center;justify-content:center;
+  padding:0 4px;font-weight:700;}
+.header-icon-img{width:19px;height:19px;object-fit:contain;border-radius:4px;}
+.support-float .header-icon-img{width:24px;height:24px;}
+
+/* Categories */
+.categories-bar{background:rgba(0,0,0,.22);padding:13px 15px;border-bottom:1px solid var(--glass-border);
+  position:sticky;top:78px;z-index:900;backdrop-filter:blur(10px);}
+.categories-container{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;max-width:1300px;margin:0 auto;
+  overflow-x:auto;}
+.category-btn{padding:9px 18px;background:var(--glass-bg);border:1px solid var(--glass-border);
+  border-radius:22px;color:#fff;cursor:pointer;transition:.25s;display:flex;align-items:center;gap:7px;
+  font-size:13.5px;white-space:nowrap;}
+.category-btn:hover{background:var(--glass-bg-hover);transform:translateY(-2px);}
+.category-btn.active{background:linear-gradient(120deg,var(--accent-violet),#6d28d9);border-color:var(--accent-violet);
+  box-shadow:0 8px 20px rgba(139,92,246,.35);}
+
+/* Pages */
+.page{display:none;padding:34px 20px 10px;max-width:1360px;margin:0 auto;animation:fadeIn .5s;}
+.page.active{display:block;}
+
+/* Hero */
+.hero{position:relative;padding:56px 30px;border-radius:var(--r-lg);overflow:hidden;margin-bottom:46px;
+  background:linear-gradient(120deg,rgba(139,92,246,.22),rgba(236,72,153,.12));
+  border:1px solid var(--glass-border);display:flex;align-items:center;gap:40px;flex-wrap:wrap;}
+.hero-content{flex:1;min-width:280px;}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.09);
+  padding:6px 14px;border-radius:20px;font-size:12.5px;color:var(--accent-violet-2);margin-bottom:18px;
+  border:1px solid var(--glass-border);}
+.hero-content h2{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:800;line-height:1.35;margin-bottom:16px;}
+.hero-content h2 span{background:linear-gradient(90deg,var(--accent-violet-2),var(--accent-magenta),var(--accent-gold));
+  -webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;
+  animation:shimmer 6s linear infinite;}
+.hero-content p{color:var(--text-dim);font-size:15.5px;max-width:520px;margin-bottom:26px;line-height:1.9;}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;}
+.hero-stats{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap;}
+.hero-stat b{display:block;font-size:1.6rem;font-weight:800;color:var(--accent-gold);}
+.hero-stat span{font-size:12.5px;color:var(--text-faint);}
+.hero-visual{flex:0 0 260px;display:flex;align-items:center;justify-content:center;}
+.pos-mock{width:220px;height:280px;border-radius:26px;background:linear-gradient(160deg,#2a1a5e,#1a0f3f);
+  border:1px solid rgba(255,255,255,.16);position:relative;box-shadow:0 30px 70px rgba(76,29,149,.5);
+  animation:float3d 5s ease-in-out infinite;}
+@keyframes float3d{0%,100%{transform:translateY(0) rotate(-3deg);}50%{transform:translateY(-16px) rotate(2deg);}}
+.pos-mock::before{content:'';position:absolute;top:22px;right:20px;left:20px;height:100px;border-radius:14px;
+  background:linear-gradient(120deg,var(--accent-violet),var(--accent-magenta));opacity:.85;}
+.pos-mock::after{content:'✓ پرداخت موفق';position:absolute;top:52px;right:0;left:0;text-align:center;font-size:12px;
+  font-weight:700;color:#fff;}
+.pos-mock .pos-line{position:absolute;left:20px;right:20px;height:10px;border-radius:6px;background:rgba(255,255,255,.14);}
+.pos-mock .l1{top:140px;} .pos-mock .l2{top:160px;width:60%;} .pos-mock .l3{top:180px;width:80%;}
+.pos-mock .pos-btn{position:absolute;bottom:22px;right:20px;left:20px;height:34px;border-radius:10px;
+  background:linear-gradient(120deg,var(--accent-teal),var(--accent-teal-2));display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:700;color:#fff;}
+
+/* Buttons */
+.btn{border:none;border-radius:12px;padding:12px 22px;font-weight:700;font-size:14px;cursor:pointer;
+  display:inline-flex;align-items:center;gap:8px;transition:.25s;color:#fff;}
+.btn:active{transform:scale(.97);}
+.btn-primary{background:linear-gradient(120deg,var(--accent-violet),#6d28d9);box-shadow:0 10px 24px rgba(139,92,246,.35);}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(139,92,246,.5);}
+.btn-ghost{background:var(--glass-bg);border:1px solid var(--glass-border);}
+.btn-ghost:hover{background:var(--glass-bg-hover);}
+.btn-buy{background:linear-gradient(120deg,var(--accent-teal),var(--accent-teal-2));box-shadow:0 8px 20px rgba(15,214,168,.3);}
+.btn-buy:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(15,214,168,.45);}
+.btn-compare{background:rgba(255,255,255,.08);}
+.btn-compare.active{background:linear-gradient(120deg,var(--accent-orange),#ea580c);}
+.btn-details{background:rgba(255,255,255,.06);}
+.btn-danger{background:linear-gradient(120deg,var(--accent-red),#e11d48);}
+.action-btn{flex:1;padding:11px;border:none;border-radius:10px;cursor:pointer;font-weight:700;
+  display:flex;align-items:center;justify-content:center;gap:7px;transition:.25s;color:#fff;font-size:13.5px;}
+.action-btn:hover{filter:brightness(1.1);transform:translateY(-2px);}
+
+/* Section titles */
+.section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px;
+  padding-bottom:14px;border-bottom:1px solid var(--glass-border);flex-wrap:wrap;gap:12px;}
+.section-title h2{font-size:1.35rem;font-weight:800;display:flex;align-items:center;gap:10px;}
+.section-title h2 i{color:var(--accent-violet-2);}
+.compare-selected{display:flex;align-items:center;gap:14px;font-size:13.5px;color:var(--text-dim);}
+
+/* Products grid */
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px;}
+.product-card{background:var(--glass-bg);backdrop-filter:blur(12px);border-radius:var(--r-md);padding:18px;
+  border:1px solid var(--glass-border);transition:.35s;position:relative;overflow:hidden;cursor:pointer;}
+.product-card::before{content:'';position:absolute;inset:0;background:linear-gradient(140deg,rgba(139,92,246,.12),transparent 60%);
+  opacity:0;transition:.35s;}
+.product-card:hover{transform:translateY(-9px);border-color:rgba(139,92,246,.4);
+  box-shadow:0 20px 40px rgba(0,0,0,.35);}
+.product-card:hover::before{opacity:1;}
+.product-badge{position:absolute;top:14px;left:14px;background:linear-gradient(120deg,var(--accent-magenta),#be185d);
+  color:#fff;padding:5px 11px;border-radius:14px;font-size:11px;font-weight:800;z-index:2;}
+.product-image{width:100%;height:170px;object-fit:contain;border-radius:12px;margin-bottom:14px;
+  background:rgba(255,255,255,.04);padding:10px;transition:transform .4s ease;}
+.product-card:hover .product-image{transform:scale(1.07) rotate(-1deg);}
+.product-title{font-size:15.5px;font-weight:700;margin-bottom:8px;height:42px;overflow:hidden;line-height:1.4;}
+.product-price{color:var(--accent-gold);font-size:17px;font-weight:800;margin:8px 0;}
+.product-price .old-price{font-size:12.5px;color:#9a94ad;text-decoration:line-through;font-weight:400;display:block;}
+.product-rating{color:#ffc107;font-size:13px;margin:8px 0;display:flex;align-items:center;gap:5px;}
+.product-actions{display:flex;gap:8px;margin-top:14px;}
+
+/* Cart page */
+.cart-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;align-items:start;margin-top:26px;}
+@media(max-width:900px){.cart-layout{grid-template-columns:1fr;}}
+.cart-container{background:var(--glass-bg);backdrop-filter:blur(15px);border-radius:var(--r-lg);
+  padding:26px;border:1px solid var(--glass-border);}
+.cart-items{max-height:520px;overflow-y:auto;}
+.cart-item{display:flex;align-items:center;padding:16px 4px;border-bottom:1px solid rgba(255,255,255,.08);gap:16px;}
+.cart-item img{width:74px;height:74px;border-radius:12px;object-fit:cover;background:rgba(255,255,255,.05);}
+.cart-item-info{flex:1;}
+.cart-quantity{display:flex;align-items:center;gap:10px;margin-top:8px;}
+.quantity-btn{width:28px;height:28px;border-radius:50%;border:1px solid var(--glass-border);
+  background:var(--glass-bg);color:#fff;cursor:pointer;transition:.2s;}
+.quantity-btn:hover{background:var(--accent-violet);}
+.summary-card{background:var(--glass-bg);backdrop-filter:blur(15px);border-radius:var(--r-lg);
+  padding:24px;border:1px solid var(--glass-border);position:sticky;top:150px;}
+.summary-row{display:flex;justify-content:space-between;font-size:14px;color:var(--text-dim);padding:8px 0;}
+.cart-total{display:flex;justify-content:space-between;font-size:21px;font-weight:800;padding:16px 0;
+  border-top:1px solid var(--glass-border);margin-top:8px;color:var(--accent-gold);}
+.payment-methods{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0;}
+.payment-btn{padding:14px;background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:12px;
+  color:#fff;cursor:pointer;transition:.25s;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12.5px;}
+.payment-btn:hover{background:var(--glass-bg-hover);border-color:var(--accent-teal);}
+.payment-btn.active{background:rgba(15,214,168,.16);border-color:var(--accent-teal);}
+.form-group{margin-bottom:14px;}
+.form-group label{display:block;font-size:12.5px;color:var(--text-faint);margin-bottom:6px;}
+.form-input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--glass-border);
+  background:rgba(255,255,255,.06);color:#fff;font-size:14px;outline:none;transition:.2s;}
+.form-input:focus{border-color:var(--accent-violet);background:rgba(255,255,255,.1);}
+textarea.form-input{resize:vertical;min-height:90px;}
+.empty-state{text-align:center;padding:60px 20px;color:var(--text-faint);}
+.empty-state i{font-size:3rem;opacity:.4;margin-bottom:16px;}
+
+/* Product detail page */
+.breadcrumb{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--text-faint);margin-bottom:22px;flex-wrap:wrap;}
+.breadcrumb a{color:var(--accent-violet-2);cursor:pointer;text-decoration:none;}
+.detail-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:38px;margin-bottom:40px;}
+@media(max-width:860px){.detail-layout{grid-template-columns:1fr;}}
+.detail-gallery-main{width:100%;height:340px;border-radius:var(--r-lg);object-fit:contain;
+  background:var(--glass-bg);border:1px solid var(--glass-border);padding:20px;}
+.detail-thumbs{display:flex;gap:10px;margin-top:12px;}
+.detail-thumb{width:70px;height:70px;border-radius:10px;object-fit:contain;background:var(--glass-bg);
+  border:1px solid var(--glass-border);cursor:pointer;padding:6px;transition:.2s;}
+.detail-thumb:hover,.detail-thumb.active{border-color:var(--accent-violet);}
+.detail-tag{display:inline-block;background:rgba(139,92,246,.18);color:var(--accent-violet-2);
+  padding:5px 13px;border-radius:14px;font-size:12px;margin-bottom:12px;border:1px solid rgba(139,92,246,.3);}
+.detail-title{font-size:1.7rem;font-weight:800;margin-bottom:12px;line-height:1.4;}
+.detail-price-box{display:flex;align-items:baseline;gap:14px;margin:16px 0;}
+.detail-price{font-size:1.9rem;font-weight:800;color:var(--accent-gold);}
+.detail-old-price{font-size:14px;color:#9a94ad;text-decoration:line-through;}
+.spec-table{width:100%;border-collapse:collapse;margin-top:14px;}
+.spec-table td{padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.08);font-size:13.5px;}
+.spec-table td:first-child{color:var(--text-faint);width:38%;}
+.qty-stepper{display:flex;align-items:center;gap:12px;background:var(--glass-bg);border:1px solid var(--glass-border);
+  border-radius:12px;padding:8px 14px;width:fit-content;}
+
+/* contact & location section */
+.contact-section{margin-top:44px;background:var(--glass-bg);border-radius:var(--r-lg);padding:30px;
+  border:1px solid var(--glass-border);}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px;}
+@media(max-width:800px){.contact-grid{grid-template-columns:1fr;}}
+.info-card{display:flex;align-items:flex-start;gap:14px;background:rgba(255,255,255,.045);border-radius:14px;
+  padding:16px;border:1px solid var(--glass-border);margin-bottom:12px;}
+.info-card i{width:42px;height:42px;border-radius:12px;background:linear-gradient(120deg,var(--accent-violet),var(--accent-magenta));
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.info-card b{display:block;margin-bottom:3px;}
+.info-card span{font-size:13px;color:var(--text-dim);}
+.map-frame{width:100%;height:280px;border-radius:16px;border:1px solid var(--glass-border);filter:grayscale(.3) invert(.92) contrast(.9);}
+
+/* Comments */
+.comments-section{margin-top:44px;background:rgba(255,255,255,.04);border-radius:var(--r-lg);padding:26px;
+  border:1px solid var(--glass-border);}
+.rating-input{display:flex;gap:9px;margin-bottom:15px;}
+.rating-input i{cursor:pointer;font-size:19px;color:#ffc107;transition:.15s;}
+.rating-input i:hover{transform:scale(1.2);}
+.comment-item{background:rgba(255,255,255,.045);padding:16px;border-radius:12px;margin-bottom:13px;
+  border:1px solid var(--glass-border);}
+
+/* Account page */
+.account-wrap{max-width:520px;margin:0 auto;}
+.profile-card{background:var(--glass-bg);border-radius:var(--r-lg);padding:30px;border:1px solid var(--glass-border);
+  text-align:center;}
+.profile-avatar{width:80px;height:80px;border-radius:50%;margin:0 auto 16px;
+  background:linear-gradient(135deg,var(--accent-violet),var(--accent-magenta));display:flex;align-items:center;
+  justify-content:center;font-size:30px;font-weight:800;}
+.order-item{background:rgba(255,255,255,.045);border-radius:12px;padding:14px 16px;margin-bottom:10px;
+  display:flex;justify-content:space-between;align-items:center;border:1px solid var(--glass-border);font-size:13.5px;}
+
+/* Admin */
+.admin-tabs{display:flex;gap:10px;margin-bottom:24px;flex-wrap:wrap;}
+.admin-tab-btn{padding:10px 18px;border-radius:12px;border:1px solid var(--glass-border);background:var(--glass-bg);
+  color:#fff;cursor:pointer;font-size:13.5px;transition:.2s;}
+.admin-tab-btn.active{background:linear-gradient(120deg,var(--accent-violet),#6d28d9);}
+.admin-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-bottom:30px;}
+.stat-card{background:var(--glass-bg);padding:22px;border-radius:16px;text-align:center;border:1px solid var(--glass-border);
+  transition:.3s;}
+.stat-card:hover{transform:translateY(-4px);}
+.stat-card .num{font-size:2rem;font-weight:800;margin-top:8px;}
+.admin-product-row{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.045);padding:12px 16px;
+  border-radius:12px;margin-bottom:10px;border:1px solid var(--glass-border);flex-wrap:wrap;}
+.admin-product-row img{width:52px;height:52px;object-fit:contain;border-radius:8px;background:rgba(255,255,255,.06);padding:4px;}
+.admin-product-row .info{flex:1;min-width:180px;}
+.admin-table{width:100%;border-collapse:collapse;}
+.admin-table th,.admin-table td{padding:11px;border-bottom:1px solid rgba(255,255,255,.08);text-align:center;font-size:13.5px;}
+.admin-table th{color:var(--text-faint);font-weight:600;}
+
+/* Settings tab */
+.settings-section{background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:var(--r-md);
+  padding:22px;margin-bottom:20px;}
+.settings-section h4{font-size:14.5px;margin-bottom:16px;display:flex;align-items:center;gap:8px;color:var(--accent-violet-2);}
+.settings-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+@media(max-width:700px){.settings-grid{grid-template-columns:1fr;}}
+.logo-upload-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:16px;}
+.logo-preview{width:78px;height:78px;border-radius:16px;object-fit:cover;border:2px solid var(--glass-border);
+  background:rgba(255,255,255,.05);flex-shrink:0;}
+.file-upload-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:12px;
+  background:var(--glass-bg);border:1px dashed var(--glass-border);cursor:pointer;font-size:13px;transition:.25s;}
+.file-upload-btn:hover{background:var(--glass-bg-hover);border-color:var(--accent-violet);}
+.file-upload-btn input{display:none;}
+.font-option-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;}
+.font-option{padding:14px 10px;text-align:center;border-radius:12px;border:1.5px solid var(--glass-border);
+  background:var(--glass-bg);cursor:pointer;transition:.2s;font-size:15px;}
+.font-option:hover{background:var(--glass-bg-hover);}
+.font-option.active{border-color:var(--accent-violet);background:rgba(139,92,246,.18);box-shadow:0 6px 18px rgba(139,92,246,.3);}
+.icon-input-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+.icon-input-row .icon-preview-box{width:44px;height:44px;flex-shrink:0;border-radius:10px;background:var(--glass-bg);
+  border:1px solid var(--glass-border);display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.icon-input-row .icon-preview-box i{font-size:17px;color:var(--accent-violet-2);}
+.icon-input-row .icon-preview-box img{width:100%;height:100%;object-fit:contain;}
+.icon-input-row .form-input{flex:1;min-width:120px;}
+.icon-mini-upload{display:inline-flex;align-items:center;gap:6px;padding:9px 12px;border-radius:10px;
+  background:var(--glass-bg);border:1px dashed var(--glass-border);cursor:pointer;font-size:12px;white-space:nowrap;transition:.2s;}
+.icon-mini-upload:hover{border-color:var(--accent-violet);}
+.icon-mini-upload input{display:none;}
+.icon-clear-btn{background:none;border:1px solid var(--glass-border);color:var(--text-faint);border-radius:10px;
+  padding:9px 10px;cursor:pointer;font-size:12px;}
+.icon-clear-btn:hover{color:#fff;border-color:var(--accent-red);}
+
+/* Theme colors */
+.theme-preset-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px;margin-bottom:20px;}
+.theme-preset{border-radius:14px;border:1.5px solid var(--glass-border);cursor:pointer;overflow:hidden;transition:.2s;background:var(--glass-bg);}
+.theme-preset:hover{transform:translateY(-3px);}
+.theme-preset.active{border-color:var(--accent-violet);box-shadow:0 6px 18px rgba(139,92,246,.35);}
+.theme-preset .swatch-bar{height:44px;display:flex;}
+.theme-preset .swatch-bar span{flex:1;}
+.theme-preset .preset-label{font-size:11.5px;text-align:center;padding:8px 4px;color:var(--text-dim);}
+.color-fields-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;}
+.color-field{background:rgba(255,255,255,.04);border:1px solid var(--glass-border);border-radius:12px;padding:10px 12px;
+  display:flex;align-items:center;gap:10px;}
+.color-field input[type=color]{width:38px;height:38px;border:none;border-radius:8px;background:none;cursor:pointer;padding:0;flex-shrink:0;}
+.color-field .cf-label{font-size:12px;color:var(--text-dim);flex:1;}
+.color-field .cf-hex{width:78px;background:transparent;border:1px solid var(--glass-border);border-radius:8px;
+  color:#fff;font-size:11px;padding:5px 6px;text-align:center;direction:ltr;}
+
+/* Custom font upload */
+.custom-font-box{margin-top:16px;padding-top:16px;border-top:1px dashed var(--glass-border);display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+.custom-font-name{font-size:12.5px;color:var(--text-dim);}
+
+/* Hero slides admin */
+.hero-slide-card{background:rgba(255,255,255,.04);border:1px solid var(--glass-border);border-radius:14px;
+  padding:16px;margin-bottom:14px;}
+.hero-slide-card .hsc-top{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap;}
+.hsc-img-preview{width:110px;height:70px;border-radius:10px;object-fit:cover;background:rgba(255,255,255,.06);
+  border:1px solid var(--glass-border);flex-shrink:0;}
+.hsc-fields{flex:1;min-width:220px;display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.hsc-fields .form-group{margin-bottom:0;grid-column:1/-1;}
+@media(max-width:640px){.hsc-fields{grid-template-columns:1fr;}}
+.hsc-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap;}
+.hsc-actions button{background:var(--glass-bg);border:1px solid var(--glass-border);color:#fff;border-radius:9px;
+  padding:7px 12px;font-size:12px;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:6px;}
+.hsc-actions button:hover{background:var(--glass-bg-hover);}
+.hsc-actions button.danger:hover{border-color:var(--accent-red);color:var(--accent-red);}
+
+/* Hero slider (front) */
+.hero-slider{position:relative;border-radius:var(--r-lg);overflow:hidden;margin-bottom:26px;
+  border:1px solid var(--glass-border);height:340px;}
+@media(max-width:700px){.hero-slider{height:280px;}}
+.hs-slide{position:absolute;inset:0;opacity:0;transition:opacity .7s ease;background-size:cover;background-position:center;
+  display:flex;align-items:flex-end;}
+.hs-slide.active{opacity:1;}
+.hs-slide::before{content:'';position:absolute;inset:0;
+  background:linear-gradient(0deg,rgba(8,4,24,.88) 0%,rgba(13,8,33,.55) 55%,rgba(76,29,149,.35) 100%);}
+.hs-slide-inner{position:relative;padding:28px 32px;max-width:640px;cursor:pointer;}
+.hs-slide-inner h3{font-size:clamp(1.3rem,3vw,1.9rem);font-weight:800;margin-bottom:10px;}
+.hs-slide-inner p{color:var(--text-dim);font-size:14px;line-height:1.8;margin-bottom:16px;max-width:520px;}
+.hs-dots{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:5;}
+.hs-dot{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.35);cursor:pointer;transition:.2s;border:none;}
+.hs-dot.active{background:var(--accent-violet-2);width:22px;border-radius:6px;}
+.hs-arrow{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;
+  background:rgba(10,6,26,.5);backdrop-filter:blur(6px);border:1px solid var(--glass-border);color:#fff;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:5;transition:.2s;}
+.hs-arrow:hover{background:var(--accent-violet);}
+.hs-arrow.prev{right:14px;} .hs-arrow.next{left:14px;}
+
+/* Modal */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(5,2,15,.78);backdrop-filter:blur(4px);
+  z-index:2000;justify-content:center;align-items:center;padding:20px;}
+.modal-content{background:linear-gradient(160deg,#241452,#160b39);border-radius:22px;padding:30px;
+  width:100%;max-width:560px;border:1px solid var(--glass-border);position:relative;animation:modalSlide .3s ease;
+  max-height:88vh;overflow-y:auto;}
+@keyframes modalSlide{from{transform:translateY(-40px);opacity:0;}to{transform:translateY(0);opacity:1;}}
+.compare-modal .modal-content{max-width:820px;}
+.compare-table{width:100%;border-collapse:collapse;margin-top:20px;}
+.compare-table th,.compare-table td{padding:12px;border:1px solid var(--glass-border);text-align:center;font-size:13px;}
+.modal-close{position:absolute;left:18px;top:18px;background:rgba(255,255,255,.08);border:none;color:#fff;
+  font-size:16px;cursor:pointer;width:34px;height:34px;border-radius:50%;transition:.2s;}
+.modal-close:hover{background:var(--accent-red);}
+
+footer{background:rgba(0,0,0,.28);padding:44px 20px 26px;margin-top:60px;border-top:1px solid var(--glass-border);}
+.footer-content{max-width:1300px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:32px;}
+.footer-content h3{margin-bottom:14px;font-size:15px;}
+.footer-content p,.footer-content a{font-size:13.5px;color:var(--text-dim);line-height:2.1;text-decoration:none;}
+.footer-content a:hover{color:var(--accent-violet-2);}
+.footer-bottom{text-align:center;margin-top:30px;padding-top:20px;border-top:1px solid var(--glass-border);
+  font-size:12px;color:var(--text-faint);}
+.footer-bottom a{color:var(--text-faint);}
+
+.loading{display:inline-block;width:18px;height:18px;border:3px solid rgba(255,255,255,.3);border-radius:50%;
+  border-top-color:#fff;animation:spin 1s linear infinite;}
+
+@media(max-width:768px){
+  .categories-container{justify-content:flex-start;overflow-x:auto;padding-bottom:8px;}
+  .products-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;}
+  .product-card{padding:12px;}
+  .cart-item{flex-direction:column;text-align:center;}
+  .payment-methods{grid-template-columns:1fr;}
+  .search-container{margin:8px 0;order:3;width:100%;max-width:100%;}
+  header{flex-wrap:wrap;}
+  .hero{padding:32px 20px;}
+  .categories-bar{top:0;}
+}
+</style>
+</head>
+<body>
+<div class="aurora-wrap">
+  <div class="aurora-blob blob-a"></div>
+  <div class="aurora-blob blob-b"></div>
+  <div class="aurora-blob blob-c"></div>
+</div>
+<div class="grain-overlay"></div>
+<div class="floating-circles" id="floatingCircles"></div>
+
+<div class="support-float" onclick="sendEmail()" title="ارسال ایمیل پشتیبانی">
+  <i class="fas fa-headset" id="iconSupport"></i><img id="iconSupportImg" class="header-icon-img" style="display:none;">
+</div>
+
+<!-- Header -->
+<header>
+  <div class="logo-container" onclick="showPage('home')">
+    <img src="" class="logo" alt="لوگو" id="siteLogoImg">
+    <div class="logo-text">
+      <h1 id="siteNameText">ناروین پوز</h1>
+      <p id="siteTaglineText">فروشگاه تخصصی دستگاه‌های پرداخت</p>
+    </div>
+  </div>
+
+  <div class="search-container">
+    <input type="text" id="searchInput" placeholder="جستجوی محصولات، برندها...">
+    <button onclick="searchProducts()"><i class="fas fa-search" id="iconSearch"></i><img id="iconSearchImg" class="header-icon-img" style="display:none;"></button>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+
+  <div class="header-actions">
+    <button class="icon-btn" onclick="showPage('account')" title="حساب کاربری">
+      <i class="fas fa-user" id="iconAccount"></i><img id="iconAccountImg" class="header-icon-img" style="display:none;">
+    </button>
+    <button class="icon-btn" onclick="showPage('cart')" title="سبد خرید">
+      <i class="fas fa-shopping-cart" id="iconCart"></i><img id="iconCartImg" class="header-icon-img" style="display:none;">
+      <span class="icon-badge" id="cartCount">0</span>
+    </button>
+    <button class="icon-btn" onclick="showCompareModal()" title="مقایسه محصولات">
+      <i class="fas fa-balance-scale" id="iconCompare"></i><img id="iconCompareImg" class="header-icon-img" style="display:none;">
+      <span class="icon-badge" id="compareCount">0</span>
+    </button>
+    <button class="icon-btn" onclick="showPage('admin')" id="adminBtn" title="پنل مدیریت" style="display:none;">
+      <i class="fas fa-cog" id="iconAdmin"></i><img id="iconAdminImg" class="header-icon-img" style="display:none;">
+    </button>
+  </div>
+</header>
+
+<!-- Categories -->
+<div class="categories-bar">
+  <div class="categories-container" id="categoriesContainer">
+    <button class="category-btn active" onclick="showPage('home')" data-cat="home"><i class="fas fa-home"></i> همه محصولات</button>
+  </div>
+</div>
+
+<!-- HOME PAGE -->
+<div id="homePage" class="page active">
+  <div class="hero-slider" id="heroSliderWrap" style="display:none;"></div>
+
+  <div class="hero reveal">
+    <div class="hero-content">
+      <div class="hero-eyebrow"><i class="fas fa-bolt"></i> <span id="heroEyebrowText">بیش از ۱۰ سال تجربه در پرداخت الکترونیک</span></div>
+      <h2 id="heroTitleText">دستگاه پرداخت بعدی‌ات را <span>هوشمندانه</span> انتخاب کن</h2>
+      <p id="heroDescText">ناروین پوز، مرجع تخصصی خرید دستگاه‌های کش‌لس، پوز، ATM و لوازم جانبی با گارانتی اصالت کالا و پشتیبانی سریع.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" onclick="document.getElementById('productsGrid').scrollIntoView({behavior:'smooth'})"><i class="fas fa-shopping-bag"></i> مشاهده محصولات</button>
+        <button class="btn btn-ghost" onclick="showPage('contact')"><i class="fas fa-phone"></i> تماس با ما</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b id="heroProductCount">۵۰+</b><span>محصول متنوع</span></div>
+        <div class="hero-stat"><b>۱۰+</b><span>سال تجربه</span></div>
+        <div class="hero-stat"><b>۱۸ ماه</b><span>گارانتی</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="pos-mock">
+        <div class="pos-line l1"></div><div class="pos-line l2"></div><div class="pos-line l3"></div>
+        <div class="pos-btn">تراکنش موفق</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-title">
+    <h2><i class="fas fa-gem"></i> همه محصولات</h2>
+    <div class="compare-selected">
+      <span id="selectedForCompare">۰ محصول انتخاب شده</span>
+      <button class="btn btn-ghost" onclick="showCompareModal()" style="padding:9px 16px;"><i class="fas fa-balance-scale"></i> مقایسه</button>
+    </div>
+  </div>
+
+  <div class="products-grid" id="productsGrid"></div>
+</div>
+
+<!-- CATEGORY PAGE (shared) -->
+<div id="categoryPage" class="page">
+  <div class="section-title">
+    <h2 id="categoryPageTitle"><i class="fas fa-th"></i> دسته‌بندی</h2>
+    <button class="btn btn-ghost" onclick="showPage('home')"><i class="fas fa-arrow-right"></i> بازگشت</button>
+  </div>
+  <div class="products-grid" id="categoryProductsGrid"></div>
+</div>
+
+<!-- PRODUCT DETAIL PAGE -->
+<div id="productDetailPage" class="page">
+  <div class="breadcrumb">
+    <a onclick="showPage('home')">خانه</a> <i class="fas fa-chevron-left" style="font-size:10px;"></i>
+    <span id="detailBreadcrumbCat">دسته‌بندی</span> <i class="fas fa-chevron-left" style="font-size:10px;"></i>
+    <span id="detailBreadcrumbName" style="color:#fff;">محصول</span>
+  </div>
+
+  <div class="detail-layout">
+    <div>
+      <img id="detailMainImage" class="detail-gallery-main reveal" src="" alt="">
+      <div class="detail-thumbs" id="detailThumbs"></div>
+    </div>
+    <div class="reveal">
+      <span class="detail-tag" id="detailCategoryTag">دسته‌بندی</span>
+      <h1 class="detail-title" id="detailTitle">نام محصول</h1>
+      <div class="product-rating" id="detailRating" style="font-size:15px;"></div>
+      <div class="detail-price-box">
+        <span class="detail-price" id="detailPrice">۰ تومان</span>
+        <span class="detail-old-price" id="detailOldPrice"></span>
+      </div>
+      <p style="color:var(--text-dim);line-height:2;margin:16px 0;" id="detailDescription"></p>
+
+      <table class="spec-table" id="detailSpecs"></table>
+
+      <div style="margin:22px 0;">
+        <span style="font-size:13px;color:var(--text-faint);">تعداد:</span>
+        <div class="qty-stepper" style="margin-top:8px;">
+          <button class="quantity-btn" onclick="changeDetailQty(-1)"><i class="fas fa-minus"></i></button>
+          <span id="detailQty">۱</span>
+          <button class="quantity-btn" onclick="changeDetailQty(1)"><i class="fas fa-plus"></i></button>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:12px;">
+        <button class="btn btn-buy" style="flex:1;" onclick="addDetailToCart()"><i class="fas fa-cart-plus"></i> افزودن به سبد خرید</button>
+        <button class="btn btn-compare" id="detailCompareBtn" onclick="toggleCompare(currentProductId); refreshDetailCompareBtn();"><i class="fas fa-balance-scale"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact & Location section on product page -->
+  <div class="contact-section reveal">
+    <h2><i class="fas fa-map-marked-alt"></i> ارتباط با فروشنده و موقعیت مکانی</h2>
+    <div class="contact-grid">
+      <div>
+        <div class="info-card"><i class="fas fa-phone-alt"></i><div><b>تماس تلفنی</b><span class="site-phone-text">۰۲۱-۱۲۳۴۵۶۷۸</span></div></div>
+        <div class="info-card"><i class="fas fa-envelope"></i><div><b>ایمیل پشتیبانی</b><span class="site-email-text">support@narvinpos.com</span></div></div>
+        <div class="info-card"><i class="fas fa-map-marker-alt"></i><div><b>آدرس فروشگاه</b><span class="site-address-text">تهران، خیابان ولیعصر، نبش کوچه بهار، پلاک ۱۲</span></div></div>
+        <div class="info-card"><i class="fas fa-clock"></i><div><b>ساعت کاری</b><span class="site-hours-text">شنبه تا پنج‌شنبه، ۹ صبح تا ۸ شب</span></div></div>
+      </div>
+      <iframe class="map-frame" loading="lazy" src="https://www.google.com/maps?q=Tehran,Valiasr%20Street&output=embed"></iframe>
+    </div>
+  </div>
+
+  <!-- Comments -->
+  <div class="comments-section">
+    <h3><i class="fas fa-comments"></i> نظرات کاربران</h3>
+    <div class="comment-form" style="margin:20px 0;">
+      <div class="rating-input" id="commentRating">
+        <i class="far fa-star" data-rating="1"></i><i class="far fa-star" data-rating="2"></i>
+        <i class="far fa-star" data-rating="3"></i><i class="far fa-star" data-rating="4"></i>
+        <i class="far fa-star" data-rating="5"></i>
+      </div>
+      <textarea class="form-input" id="commentText" placeholder="نظر خود را بنویسید..."></textarea>
+      <button class="btn btn-buy" style="width:100%;margin-top:12px;" onclick="submitComment()"><i class="fas fa-paper-plane"></i> ارسال نظر</button>
+    </div>
+    <div class="comments-list" id="productComments"></div>
+  </div>
+</div>
+
+<!-- CART PAGE -->
+<div id="cartPage" class="page">
+  <div class="section-title">
+    <h2><i class="fas fa-shopping-cart"></i> سبد خرید شما</h2>
+    <button class="btn btn-ghost" onclick="showPage('home')"><i class="fas fa-arrow-right"></i> ادامه خرید</button>
+  </div>
+
+  <div class="cart-layout">
+    <div class="cart-container">
+      <div class="cart-items" id="cartItems"></div>
+    </div>
+
+    <div class="summary-card">
+      <h3 style="margin-bottom:16px;"><i class="fas fa-receipt"></i> خلاصه سفارش</h3>
+      <div class="summary-row"><span>تعداد اقلام</span><span id="cartItemsCount">۰</span></div>
+      <div class="summary-row"><span>هزینه ارسال</span><span>رایگان</span></div>
+      <div class="cart-total"><span>جمع کل:</span><span id="cartTotalPrice">۰ تومان</span></div>
+
+      <h4 style="margin:18px 0 10px;font-size:13.5px;color:var(--text-faint);"><i class="fas fa-id-card"></i> اطلاعات گیرنده</h4>
+      <div class="form-group"><input class="form-input" id="checkoutFirstName" placeholder="نام"></div>
+      <div class="form-group"><input class="form-input" id="checkoutLastName" placeholder="نام خانوادگی"></div>
+      <div class="form-group"><input class="form-input" id="checkoutPhone" placeholder="شماره موبایل (مثال: 09121234567)"></div>
+
+      <h4 style="margin:18px 0 10px;font-size:13.5px;color:var(--text-faint);"><i class="fas fa-wallet"></i> روش پرداخت</h4>
+      <div class="payment-methods">
+        <button class="payment-btn" onclick="selectPayment('zarinpal', this)"><i class="fas fa-credit-card"></i><span>زرین‌پال</span></button>
+        <button class="payment-btn" onclick="selectPayment('mellat', this)"><i class="fas fa-university"></i><span>بانک ملت</span></button>
+        <button class="payment-btn" onclick="selectPayment('saman', this)"><i class="fas fa-landmark"></i><span>بانک سامان</span></button>
+        <button class="payment-btn" onclick="selectPayment('wallet', this)"><i class="fas fa-wallet"></i><span>کیف پول</span></button>
+      </div>
+
+      <button class="btn btn-buy" onclick="processPayment()" style="width:100%;padding:15px;font-size:15px;margin-top:10px;">
+        <i class="fas fa-lock"></i> پرداخت نهایی
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT PAGE -->
+<div id="contactPage" class="page">
+  <div class="section-title">
+    <h2><i class="fas fa-map-marked-alt"></i> ارتباط با ما</h2>
+    <button class="btn btn-ghost" onclick="showPage('home')"><i class="fas fa-arrow-right"></i> بازگشت</button>
+  </div>
+  <div class="contact-section" style="margin-top:0;">
+    <div class="contact-grid">
+      <div>
+        <div class="info-card"><i class="fas fa-phone-alt"></i><div><b>تماس تلفنی</b><span class="site-phone-text">۰۲۱-۱۲۳۴۵۶۷۸</span></div></div>
+        <div class="info-card"><i class="fas fa-envelope"></i><div><b>ایمیل پشتیبانی</b><span class="site-email-text">support@narvinpos.com</span></div></div>
+        <div class="info-card"><i class="fas fa-map-marker-alt"></i><div><b>آدرس فروشگاه</b><span class="site-address-text">تهران، خیابان ولیعصر، نبش کوچه بهار، پلاک ۱۲</span></div></div>
+        <div class="info-card"><i class="fas fa-clock"></i><div><b>ساعت کاری</b><span class="site-hours-text">شنبه تا پنج‌شنبه، ۹ صبح تا ۸ شب</span></div></div>
+        <button class="btn btn-primary" style="margin-top:10px;" onclick="sendEmail()"><i class="fas fa-paper-plane"></i> ارسال ایمیل به پشتیبانی</button>
+      </div>
+      <iframe class="map-frame" style="height:100%;min-height:320px;" loading="lazy" src="https://www.google.com/maps?q=Tehran,Valiasr%20Street&output=embed"></iframe>
+    </div>
+  </div>
+</div>
+
+<!-- ACCOUNT PAGE (customer registration) -->
+<div id="accountPage" class="page">
+  <div class="section-title">
+    <h2><i class="fas fa-user-circle"></i> حساب کاربری</h2>
+    <button class="btn btn-ghost" onclick="showPage('home')"><i class="fas fa-arrow-right"></i> بازگشت</button>
+  </div>
+
+  <div class="account-wrap" id="accountContent"></div>
+</div>
+
+<!-- ADMIN PANEL -->
+<div id="adminPage" class="page">
+  <div class="section-title">
+    <h2><i class="fas fa-cog"></i> پنل مدیریت</h2>
+    <button class="btn btn-danger" onclick="logoutAdmin()"><i class="fas fa-sign-out-alt"></i> خروج</button>
+  </div>
+
+  <div class="admin-tabs">
+    <button class="admin-tab-btn active" data-tab="dashboard" onclick="showAdminTab('dashboard')"><i class="fas fa-chart-pie"></i> داشبورد</button>
+    <button class="admin-tab-btn" data-tab="products" onclick="showAdminTab('products')"><i class="fas fa-box"></i> محصولات</button>
+    <button class="admin-tab-btn" data-tab="customers" onclick="showAdminTab('customers')"><i class="fas fa-users"></i> مشتریان</button>
+    <button class="admin-tab-btn" data-tab="orders" onclick="showAdminTab('orders')"><i class="fas fa-receipt"></i> سفارشات</button>
+    <button class="admin-tab-btn" data-tab="settings" onclick="showAdminTab('settings')"><i class="fas fa-palette"></i> تنظیمات سایت</button>
+    <button class="admin-tab-btn" data-tab="categories" onclick="showAdminTab('categories')"><i class="fas fa-layer-group"></i> دسته‌بندی‌ها</button>
+  </div>
+
+  <div id="adminTabDashboard" class="admin-tab-content">
+    <div class="admin-stats">
+      <div class="stat-card"><i class="fas fa-box" style="color:var(--accent-teal);"></i><div class="num" id="adminProductsCount">0</div><div>تعداد محصولات</div></div>
+      <div class="stat-card"><i class="fas fa-users" style="color:var(--accent-orange);"></i><div class="num" id="adminUsersCount">0</div><div>مشتریان ثبت‌نامی</div></div>
+      <div class="stat-card"><i class="fas fa-receipt" style="color:var(--accent-magenta);"></i><div class="num" id="adminOrdersCount">0</div><div>تعداد سفارشات</div></div>
+      <div class="stat-card"><i class="fas fa-coins" style="color:var(--accent-gold);"></i><div class="num" id="adminRevenue" style="font-size:1.15rem;">0</div><div>درآمد کل (تومان)</div></div>
+    </div>
+  </div>
+
+  <div id="adminTabProducts" class="admin-tab-content" style="display:none;">
+    <button class="btn btn-primary" onclick="showProductForm()" style="margin-bottom:20px;"><i class="fas fa-plus"></i> افزودن محصول جدید</button>
+    <div id="adminProductsList"></div>
+  </div>
+
+  <div id="adminTabCustomers" class="admin-tab-content" style="display:none;">
+    <div class="cart-container" style="overflow-x:auto;">
+      <table class="admin-table">
+        <thead><tr><th>نام و نام خانوادگی</th><th>شماره موبایل</th><th>تاریخ ثبت‌نام</th></tr></thead>
+        <tbody id="adminCustomersTable"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="adminTabOrders" class="admin-tab-content" style="display:none;">
+    <div class="cart-container" style="overflow-x:auto;">
+      <table class="admin-table">
+        <thead><tr><th>گیرنده</th><th>موبایل</th><th>مبلغ</th><th>روش پرداخت</th><th>تاریخ</th></tr></thead>
+        <tbody id="adminOrdersTable"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="adminTabSettings" class="admin-tab-content" style="display:none;">
+
+    <div class="settings-section">
+      <h4><i class="fas fa-image"></i> لوگو و نام برند</h4>
+      <div class="logo-upload-row">
+        <img id="stLogoPreview" class="logo-preview" src="" alt="پیش‌نمایش لوگو">
+        <label class="file-upload-btn">
+          <i class="fas fa-upload"></i> آپلود لوگو از سیستم
+          <input type="file" accept="image/*" id="stLogoFile" onchange="handleLogoUpload(event)">
+        </label>
+      </div>
+      <div class="settings-grid">
+        <div class="form-group"><label>یا آدرس اینترنتی لوگو</label><input class="form-input" id="stLogoUrl" placeholder="https://..."></div>
+        <div class="form-group"><label>نام سایت / برند</label><input class="form-input" id="stSiteName"></div>
+        <div class="form-group" style="grid-column:1/-1;"><label>شعار زیر لوگو</label><input class="form-input" id="stTagline"></div>
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h4><i class="fas fa-palette"></i> تم رنگی سایت</h4>
+      <div class="theme-preset-grid" id="themePresetGrid"></div>
+      <div class="color-fields-grid" id="colorFieldsGrid"></div>
+    </div>
+
+    <div class="settings-section">
+      <h4><i class="fas fa-font"></i> فونت سایت</h4>
+      <div class="font-option-grid" id="fontOptionGrid"></div>
+      <div class="custom-font-box">
+        <label class="file-upload-btn">
+          <i class="fas fa-upload"></i> آپلود فونت اختصاصی (woff2 / woff / ttf / otf)
+          <input type="file" accept=".woff,.woff2,.ttf,.otf" id="stCustomFontFile" onchange="handleCustomFontUpload(event)">
+        </label>
+        <span class="custom-font-name" id="customFontNameLabel">فونتی آپلود نشده</span>
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h4><i class="fas fa-images"></i> اسلایدر بالای سایت</h4>
+      <div id="heroSlidesList"></div>
+      <button class="btn btn-ghost" onclick="addHeroSlide()"><i class="fas fa-plus"></i> افزودن اسلاید جدید</button>
+    </div>
+
+    <div class="settings-section">
+      <h4><i class="fas fa-house"></i> متن‌های صفحه اصلی (هیرو)</h4>
+      <div class="settings-grid">
+        <div class="form-group" style="grid-column:1/-1;"><label>متن نشان بالای عنوان</label><input class="form-input" id="stHeroEyebrow"></div>
+        <div class="form-group" style="grid-column:1/-1;"><label>عنوان اصلی (کلمه‌ای که می‌خواهید رنگی شود را داخل ستاره بگذارید، مثال: بعدی‌ات را *هوشمندانه* انتخاب کن)</label><input class="form-input" id="stHeroTitle"></div>
+        <div class="form-group" style="grid-column:1/-1;"><label>توضیح زیر عنوان</label><textarea class="form-input" id="stHeroDesc"></textarea></div>
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h4><i class="fas fa-address-book"></i> اطلاعات تماس (در فوتر، صفحه تماس و صفحه محصول نمایش داده می‌شود)</h4>
+      <div class="settings-grid">
+        <div class="form-group"><label>شماره تلفن</label><input class="form-input" id="stPhone"></div>
+        <div class="form-group"><label>ایمیل پشتیبانی</label><input class="form-input" id="stEmail"></div>
+        <div class="form-group" style="grid-column:1/-1;"><label>آدرس فروشگاه</label><input class="form-input" id="stAddress"></div>
+        <div class="form-group" style="grid-column:1/-1;"><label>ساعت کاری</label><input class="form-input" id="stHours"></div>
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h4><i class="fas fa-shoe-prints"></i> فوتر</h4>
+      <div class="settings-grid">
+        <div class="form-group" style="grid-column:1/-1;"><label>توضیح کوتاه درباره برند (ستون اول فوتر)</label><textarea class="form-input" id="stFooterAbout"></textarea></div>
+        <div class="form-group" style="grid-column:1/-1;"><label>متن کپی‌رایت پایین فوتر</label><input class="form-input" id="stFooterCopyright"></div>
+      </div>
+    </div>
+
+    <div class="settings-section">
+      <h4><i class="fas fa-icons"></i> آیکون‌های هدر و دکمه‌ها</h4>
+      <div class="settings-grid" id="headerIconsGrid"></div>
+      <p style="font-size:11.5px;color:var(--text-faint);margin-top:10px;">نام کلاس آیکون رو از fontawesome.com پیدا کن (مثال: fa-shopping-bag، fa-cart-shopping، fa-circle-user)</p>
+    </div>
+
+    <div style="display:flex;gap:12px;">
+      <button class="btn btn-buy" style="flex:1;" onclick="saveSiteSettings()"><i class="fas fa-save"></i> ذخیره همه تنظیمات</button>
+      <button class="btn btn-danger" onclick="resetSiteSettings()"><i class="fas fa-rotate-left"></i> بازگشت به حالت پیش‌فرض</button>
+    </div>
+  </div>
+
+  <div id="adminTabCategories" class="admin-tab-content" style="display:none;">
+    <button class="btn btn-primary" onclick="showCategoryForm()" style="margin-bottom:20px;"><i class="fas fa-plus"></i> افزودن دسته‌بندی جدید</button>
+    <div id="adminCategoriesList"></div>
+  </div>
+</div>
+
+<!-- Category Form Modal (Admin add/edit) -->
+<div id="categoryFormModal" class="modal-overlay">
+  <div class="modal-content" style="max-width:440px;">
+    <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+    <h2 id="categoryFormTitle" style="margin-bottom:20px;"><i class="fas fa-layer-group"></i> افزودن دسته‌بندی</h2>
+    <input type="hidden" id="cfKey">
+    <div class="form-group"><label>نام دسته‌بندی</label><input class="form-input" id="cfLabel" placeholder="مثال: دستگاه کارتخوان سیار"></div>
+    <div class="form-group">
+      <label>آیکون (نام کلاس Font Awesome)</label>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <div class="quantity-btn" style="width:44px;height:44px;flex-shrink:0;display:flex;align-items:center;justify-content:center;">
+          <i class="fas" id="cfIconPreview" style="font-size:18px;"></i>
+        </div>
+        <input class="form-input" id="cfIcon" placeholder="fa-mobile-screen" oninput="document.getElementById('cfIconPreview').className='fas '+(this.value.trim()||'fa-tag')">
+      </div>
+      <p style="font-size:11.5px;color:var(--text-faint);margin-top:6px;">می‌تونی از سایت fontawesome.com اسم آیکون دلخواه رو پیدا کنی. اگر خالی بگذاری آیکون پیش‌فرض استفاده می‌شود.</p>
+    </div>
+    <div style="display:flex;gap:12px;">
+      <button class="btn btn-buy" style="flex:1;" onclick="saveCategoryForm()"><i class="fas fa-save"></i> ذخیره دسته‌بندی</button>
+      <button class="btn btn-ghost" onclick="closeModal()">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<!-- Product Form Modal (Admin add/edit) -->
+<div id="productFormModal" class="modal-overlay">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+    <h2 id="productFormTitle" style="margin-bottom:20px;"><i class="fas fa-box"></i> افزودن محصول</h2>
+    <input type="hidden" id="pfId">
+    <div class="form-group"><label>نام محصول</label><input class="form-input" id="pfName"></div>
+    <div class="form-group"><label>برند</label><input class="form-input" id="pfBrand"></div>
+    <div class="form-group"><label>دسته‌بندی</label>
+      <select class="form-input" id="pfCategory"></select>
+    </div>
+    <div class="form-group"><label>قیمت (تومان)</label><input class="form-input" type="number" id="pfPrice"></div>
+    <div class="form-group"><label>قیمت قبل از تخفیف (اختیاری)</label><input class="form-input" type="number" id="pfOldPrice"></div>
+    <div class="form-group"><label>توضیحات</label><textarea class="form-input" id="pfDescription"></textarea></div>
+    <div class="form-group"><label>ویژگی‌ها (با کاما جدا کنید)</label><input class="form-input" id="pfFeatures" placeholder="پردازنده قدرتمند, صفحه لمسی, ..."></div>
+    <div class="form-group"><label>آدرس تصویر</label><input class="form-input" id="pfImage" placeholder="https://..."></div>
+    <div class="form-group"><label>برچسب (اختیاری)</label><input class="form-input" id="pfBadge" placeholder="جدید / ۲۰٪ تخفیف"></div>
+    <div style="display:flex;gap:12px;">
+      <button class="btn btn-buy" style="flex:1;" onclick="saveProductForm()"><i class="fas fa-save"></i> ذخیره محصول</button>
+      <button class="btn btn-ghost" onclick="closeModal()">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<!-- Compare Modal -->
+<div id="compareModal" class="modal-overlay compare-modal">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+    <h2 style="text-align:center;margin-bottom:10px;"><i class="fas fa-balance-scale"></i> مقایسه محصولات</h2>
+    <div id="compareContent"></div>
+  </div>
+</div>
+
+<!-- Admin Login Modal -->
+<div id="loginModal" class="modal-overlay">
+  <div class="modal-content" style="max-width:420px;">
+    <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+    <h2 style="text-align:center;margin-bottom:22px;"><i class="fas fa-user-shield"></i> ورود مدیران</h2>
+    <div class="form-group"><input class="form-input" id="loginUsername" placeholder="نام کاربری"></div>
+    <div class="form-group"><input class="form-input" type="password" id="loginPassword" placeholder="رمز عبور"></div>
+    <div style="display:flex;gap:10px;">
+      <button class="btn btn-buy" style="flex:1;" onclick="loginAdmin()"><i class="fas fa-sign-in-alt"></i> ورود</button>
+      <button class="btn btn-ghost" onclick="closeModal()">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-content">
+    <div>
+      <h3 id="footerSiteNameText">ناروین پوز</h3>
+      <p id="footerAboutText">فروشگاه تخصصی دستگاه‌های پرداخت الکترونیکی با بیش از ۱۰ سال سابقه درخشان.</p>
+    </div>
+    <div>
+      <h3>تماس با ما</h3>
+      <p><i class="fas fa-phone"></i> <span class="site-phone-text">۰۲۱-۱۲۳۴۵۶۷۸</span></p>
+      <p><i class="fas fa-envelope"></i> <span class="site-email-text">support@narvinpos.com</span></p>
+      <p><i class="fas fa-map-marker-alt"></i> <span class="site-address-text">تهران، خیابان ولیعصر</span></p>
+    </div>
+    <div>
+      <h3>لینک‌های مفید</h3>
+      <p><a onclick="showPage('home')">صفحه اصلی</a></p>
+      <p><a onclick="showCategory('cashless')">دستگاه کش لس</a></p>
+      <p><a onclick="showPage('cart')">سبد خرید</a></p>
+      <p><a onclick="showPage('account')">حساب کاربری</a></p>
+      <p><a onclick="showPage('contact')">ارتباط با ما</a></p>
+    </div>
+    <div>
+      <h3>مجوزها</h3>
+      <p>✅ نماد اعتماد الکترونیکی</p>
+      <p>✅ مجوز رسمی فروش</p>
+      <p>✅ گارانتی اصالت کالا</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span id="footerCopyrightText">© تمامی حقوق برای ناروین پوز محفوظ است.</span> &nbsp;|&nbsp; <a onclick="showLoginModal()" style="cursor:pointer;">ورود مدیران</a>
+  </div>
+</footer>
+
+<script>
+/* ==================== متغیرهای اصلی ==================== */
+let currentPage='home', currentCategory='all', currentProductId=null, currentDetailQty=1;
+let isAdminLoggedIn = localStorage.getItem('narvin_admin')==='true';
+let cart = JSON.parse(localStorage.getItem('narvin_cart'))||[];
+let compareList = JSON.parse(localStorage.getItem('narvin_compare'))||[];
+let customers = JSON.parse(localStorage.getItem('narvin_customers'))||[];
+let currentCustomer = JSON.parse(localStorage.getItem('narvin_current_customer'))||null;
+let orders = JSON.parse(localStorage.getItem('narvin_orders'))||[];
+let selectedPayment=null, allProducts=[], editingProductForm=false;
+let selectedCommentRating=5;
+
+let siteCategories=JSON.parse(localStorage.getItem('narvin_categories'))||[
+  {key:'cashless',label:'دستگاه کش لس',icon:'fa-credit-card'},
+  {key:'atm',label:'دستگاه ATM',icon:'fa-university'},
+  {key:'pos',label:'دستگاه پوز',icon:'fa-cash-register'},
+  {key:'accessories',label:'لوازم جانبی',icon:'fa-plug'},
+  {key:'repair',label:'خدمات تعمیرات',icon:'fa-tools'}
+];
+let productCategories={};
+function rebuildCategoryMap(){
+  productCategories={};
+  siteCategories.forEach(c=>productCategories[c.key]=c.label);
+  productCategories.new='جدید';
+  productCategories.discount='تخفیف‌دار';
+}
+rebuildCategoryMap();
+function saveCategoriesToStorage(){ localStorage.setItem('narvin_categories',JSON.stringify(siteCategories)); }
+
+function renderCategoriesBar(){
+  const c=document.getElementById('categoriesContainer'); if(!c) return;
+  let html=`<button class="category-btn" onclick="showPage('home')" data-cat="home"><i class="fas fa-home"></i> همه محصولات</button>`;
+  siteCategories.forEach(cat=>{
+    html+=`<button class="category-btn" onclick="showCategory('${cat.key}')" data-cat="${cat.key}"><i class="fas ${cat.icon||'fa-tag'}"></i> ${cat.label}</button>`;
+  });
+  html+=`<button class="category-btn" onclick="showCategory('new')" data-cat="new"><i class="fas fa-star"></i> محصولات جدید</button>`;
+  html+=`<button class="category-btn" onclick="showCategory('discount')" data-cat="discount"><i class="fas fa-percentage"></i> تخفیف‌دارها</button>`;
+  html+=`<button class="category-btn" onclick="showPage('contact')" data-cat="contact"><i class="fas fa-map-marker-alt"></i> ارتباط با ما</button>`;
+  c.innerHTML=html;
+  const activeBtn=document.querySelector(`.category-btn[data-cat="${currentPage==='category'?currentCategory:'home'}"]`);
+  if(activeBtn) activeBtn.classList.add('active');
+}
+function renderCategorySelectOptions(selected){
+  const sel=document.getElementById('pfCategory'); if(!sel) return;
+  if(siteCategories.length===0){ sel.innerHTML='<option value="">ابتدا یک دسته‌بندی بسازید</option>'; return; }
+  sel.innerHTML=siteCategories.map(c=>`<option value="${c.key}">${c.label}</option>`).join('');
+  if(selected) sel.value=selected;
+}
+function renderAdminCategoriesList(){
+  const list=document.getElementById('adminCategoriesList'); if(!list) return;
+  list.innerHTML='';
+  if(siteCategories.length===0){ list.innerHTML=`<div class="empty-state"><i class="fas fa-layer-group"></i><p>دسته‌بندی‌ای ثبت نشده</p></div>`; return; }
+  siteCategories.forEach(c=>{
+    const count=allProducts.filter(p=>p.category===c.key).length;
+    const row=document.createElement('div');
+    row.className='admin-product-row';
+    row.innerHTML=`
+      <div style="width:52px;height:52px;border-radius:12px;background:var(--glass-bg);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+        <i class="fas ${c.icon||'fa-tag'}" style="font-size:20px;color:var(--accent-violet-2);"></i>
+      </div>
+      <div class="info">
+        <div style="font-weight:bold;">${c.label}</div>
+        <div style="color:var(--text-faint);font-size:12.5px;">${count} محصول در این دسته</div>
+      </div>
+      <button class="btn btn-ghost" onclick="showCategoryForm('${c.key}')"><i class="fas fa-edit"></i> ویرایش</button>
+      <button class="btn btn-danger" onclick="deleteCategory('${c.key}')"><i class="fas fa-trash"></i> حذف</button>`;
+    list.appendChild(row);
+  });
+}
+function showCategoryForm(key){
+  document.getElementById('cfKey').value=key||'';
+  if(key){
+    const c=siteCategories.find(x=>x.key===key);
+    document.getElementById('categoryFormTitle').innerHTML='<i class="fas fa-edit"></i> ویرایش دسته‌بندی';
+    document.getElementById('cfLabel').value=c.label;
+    document.getElementById('cfIcon').value=c.icon||'';
+  }else{
+    document.getElementById('categoryFormTitle').innerHTML='<i class="fas fa-layer-group"></i> افزودن دسته‌بندی';
+    document.getElementById('cfLabel').value='';
+    document.getElementById('cfIcon').value='';
+  }
+  document.getElementById('cfIconPreview').className='fas '+(document.getElementById('cfIcon').value.trim()||'fa-tag');
+  document.getElementById('categoryFormModal').style.display='flex';
+}
+function saveCategoryForm(){
+  const key=document.getElementById('cfKey').value;
+  const label=document.getElementById('cfLabel').value.trim();
+  const icon=document.getElementById('cfIcon').value.trim()||'fa-tag';
+  if(!label){ showNotification('لطفاً نام دسته‌بندی را وارد کنید','error'); return; }
+  if(key){
+    const c=siteCategories.find(x=>x.key===key);
+    Object.assign(c,{label,icon});
+    showNotification('دسته‌بندی ویرایش شد');
+  }else{
+    const newKey='cat_'+Date.now();
+    siteCategories.push({key:newKey,label,icon});
+    showNotification('دسته‌بندی جدید افزوده شد');
+  }
+  saveCategoriesToStorage();
+  rebuildCategoryMap();
+  renderCategoriesBar();
+  renderCategorySelectOptions();
+  renderAdminCategoriesList();
+  closeModal();
+}
+function deleteCategory(key){
+  const count=allProducts.filter(p=>p.category===key).length;
+  const msg=count>0?`${count} محصول در این دسته‌بندی وجود دارد. با حذف دسته‌بندی، این محصولات دسته‌بندی نامشخص خواهند داشت. ادامه می‌دهید؟`:'آیا از حذف این دسته‌بندی مطمئن هستید؟';
+  if(!confirm(msg)) return;
+  siteCategories=siteCategories.filter(c=>c.key!==key);
+  saveCategoriesToStorage();
+  rebuildCategoryMap();
+  renderCategoriesBar();
+  renderCategorySelectOptions();
+  renderAdminCategoriesList();
+  showNotification('دسته‌بندی حذف شد','error');
+}
+
+/* ==================== تنظیمات سایت (لوگو، متن‌ها، فونت) ==================== */
+function generateDefaultLogo(text){
+  const ch=(text||'ن').trim().charAt(0)||'ن';
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#ec4899"/></linearGradient></defs><rect width="120" height="120" rx="28" fill="url(#g)"/><text x="60" y="80" font-size="58" font-family="Vazirmatn,Tahoma,sans-serif" font-weight="800" fill="#fff" text-anchor="middle">${ch}</text></svg>`;
+  return 'data:image/svg+xml,'+encodeURIComponent(svg);
+}
+const fontOptions=[
+  {key:'vazirmatn',label:'وزیرمتن',family:'Vazirmatn',css:"https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"},
+  {key:'shabnam',label:'شبنم',family:'shabnam',css:"https://cdn.jsdelivr.net/gh/rastikerdar/shabnam-font@v5.0.1/dist/font-face.css"},
+  {key:'sahel',label:'ساحل',family:'sahel',css:"https://cdn.jsdelivr.net/gh/rastikerdar/sahel-font@v3.4.0/dist/font-face.css"},
+  {key:'samim',label:'صمیم',family:'samim',css:"https://cdn.jsdelivr.net/gh/rastikerdar/samim-font@v11.0.0/dist/font-face.css"},
+  {key:'estedad',label:'استعداد',family:'estedad',css:"https://cdn.jsdelivr.net/gh/rastikerdar/estedad-font@v2.0.0/dist/font-face.css"}
+];
+const headerIconFields=[
+  {key:'iconAccount',label:'آیکون حساب کاربری',def:'fa-user'},
+  {key:'iconCart',label:'آیکون سبد خرید',def:'fa-shopping-cart'},
+  {key:'iconCompare',label:'آیکون مقایسه',def:'fa-balance-scale'},
+  {key:'iconAdmin',label:'آیکون پنل مدیریت',def:'fa-cog'},
+  {key:'iconSearch',label:'آیکون جستجو',def:'fa-search'},
+  {key:'iconSupport',label:'آیکون پشتیبانی شناور',def:'fa-headset'}
+];
+const themeFields=[
+  {key:'bgDeep',label:'پس‌زمینه تیره اصلی',cssVar:'--bg-deep',def:'#0d0821'},
+  {key:'bgMid',label:'پس‌زمینه میانی',cssVar:'--bg-mid',def:'#1b1046'},
+  {key:'glow1',label:'نور پس‌زمینه ۱',cssVar:'--bg-glow-1',def:'#4c1d95'},
+  {key:'glow2',label:'نور پس‌زمینه ۲',cssVar:'--bg-glow-2',def:'#831b6b'},
+  {key:'accentViolet',label:'رنگ اصلی برند',cssVar:'--accent-violet',def:'#8b5cf6'},
+  {key:'accentViolet2',label:'رنگ اصلی روشن',cssVar:'--accent-violet-2',def:'#a78bfa'},
+  {key:'accentMagenta',label:'رنگ صورتی/مجنتا',cssVar:'--accent-magenta',def:'#ec4899'},
+  {key:'accentGold',label:'رنگ طلایی',cssVar:'--accent-gold',def:'#fbbf24'},
+  {key:'accentTeal',label:'رنگ فیروزه‌ای',cssVar:'--accent-teal',def:'#0fd6a8'},
+  {key:'accentTeal2',label:'فیروزه‌ای تیره',cssVar:'--accent-teal-2',def:'#059669'},
+  {key:'accentOrange',label:'رنگ نارنجی',cssVar:'--accent-orange',def:'#fb923c'},
+  {key:'accentRed',label:'رنگ قرمز',cssVar:'--accent-red',def:'#fb5678'}
+];
+const themePresets=[
+  {key:'violet',label:'بنفش (پیش‌فرض)',colors:{bgDeep:'#0d0821',bgMid:'#1b1046',glow1:'#4c1d95',glow2:'#831b6b',accentViolet:'#8b5cf6',accentViolet2:'#a78bfa',accentMagenta:'#ec4899',accentGold:'#fbbf24',accentTeal:'#0fd6a8',accentTeal2:'#059669',accentOrange:'#fb923c',accentRed:'#fb5678'}},
+  {key:'ocean',label:'اقیانوسی آبی',colors:{bgDeep:'#05101f',bgMid:'#0b2140',glow1:'#0e4d7a',glow2:'#0a6f8c',accentViolet:'#2196f3',accentViolet2:'#64b5f6',accentMagenta:'#00bcd4',accentGold:'#ffca28',accentTeal:'#26c6da',accentTeal2:'#00838f',accentOrange:'#ff8a65',accentRed:'#ef5350'}},
+  {key:'emerald',label:'سبز زمردی',colors:{bgDeep:'#04140f',bgMid:'#082a1f',glow1:'#0b4a35',glow2:'#0d6b4a',accentViolet:'#10b981',accentViolet2:'#34d399',accentMagenta:'#22c55e',accentGold:'#fbbf24',accentTeal:'#2dd4bf',accentTeal2:'#0f766e',accentOrange:'#fb923c',accentRed:'#f87171'}},
+  {key:'sunset',label:'غروب نارنجی',colors:{bgDeep:'#1a0a05',bgMid:'#331409',glow1:'#7c2d12',glow2:'#9a3412',accentViolet:'#f97316',accentViolet2:'#fb923c',accentMagenta:'#ef4444',accentGold:'#fbbf24',accentTeal:'#f59e0b',accentTeal2:'#c2410c',accentOrange:'#fdba74',accentRed:'#dc2626'}},
+  {key:'rosegold',label:'صورتی رزگلد',colors:{bgDeep:'#170a12',bgMid:'#2e1220',glow1:'#831843',glow2:'#9d174d',accentViolet:'#f472b6',accentViolet2:'#f9a8d4',accentMagenta:'#ec4899',accentGold:'#fbbf24',accentTeal:'#e879f9',accentTeal2:'#a21caf',accentOrange:'#fb923c',accentRed:'#e11d48'}},
+  {key:'mono',label:'مشکی و طلایی',colors:{bgDeep:'#050505',bgMid:'#141414',glow1:'#2a2a2a',glow2:'#3d3d3d',accentViolet:'#d4af37',accentViolet2:'#e8c766',accentMagenta:'#b08d1f',accentGold:'#ffd700',accentTeal:'#c9a227',accentTeal2:'#8a6d1a',accentOrange:'#e0b84b',accentRed:'#c0392b'}}
+];
+function defaultThemeColors(){
+  const o={}; themeFields.forEach(f=>o[f.key]=f.def); return o;
+}
+const defaultSettings={
+  logoUrl:'',
+  siteName:'ناروین پوز',
+  tagline:'فروشگاه تخصصی دستگاه‌های پرداخت',
+  heroEyebrow:'بیش از ۱۰ سال تجربه در پرداخت الکترونیک',
+  heroTitle:'دستگاه پرداخت بعدی‌ات را *هوشمندانه* انتخاب کن',
+  heroDesc:'ناروین پوز، مرجع تخصصی خرید دستگاه‌های کش‌لس، پوز، ATM و لوازم جانبی با گارانتی اصالت کالا و پشتیبانی سریع.',
+  footerAbout:'فروشگاه تخصصی دستگاه‌های پرداخت الکترونیکی با بیش از ۱۰ سال سابقه درخشان.',
+  footerCopyright:'© تمامی حقوق برای ناروین پوز محفوظ است.',
+  phone:'۰۲۱-۱۲۳۴۵۶۷۸',
+  email:'support@narvinpos.com',
+  address:'تهران، خیابان ولیعصر، نبش کوچه بهار، پلاک ۱۲',
+  hours:'شنبه تا پنج‌شنبه، ۹ صبح تا ۸ شب',
+  font:'vazirmatn',
+  customFontName:'',
+  customFontData:'',
+  customFontFormat:'',
+  iconAccount:'fa-user', iconAccountImg:'',
+  iconCart:'fa-shopping-cart', iconCartImg:'',
+  iconCompare:'fa-balance-scale', iconCompareImg:'',
+  iconAdmin:'fa-cog', iconAdminImg:'',
+  iconSearch:'fa-search', iconSearchImg:'',
+  iconSupport:'fa-headset', iconSupportImg:'',
+  theme:defaultThemeColors(),
+  heroSlides:[]
+};
+let siteSettings=Object.assign({},defaultSettings,JSON.parse(localStorage.getItem('narvin_settings')||'{}'));
+siteSettings.theme=Object.assign({},defaultThemeColors(),siteSettings.theme||{});
+if(!Array.isArray(siteSettings.heroSlides)) siteSettings.heroSlides=[];
+let draftHeroSlides=JSON.parse(JSON.stringify(siteSettings.heroSlides));
+let heroSliderIndex=0, heroSliderTimer=null;
+const loadedFontLinks={};
+
+function fontFormatFromName(name){
+  const ext=(name.split('.').pop()||'').toLowerCase();
+  if(ext==='woff2') return {format:'woff2',mime:'font/woff2'};
+  if(ext==='woff') return {format:'woff',mime:'font/woff'};
+  if(ext==='otf') return {format:'opentype',mime:'font/otf'};
+  return {format:'truetype',mime:'font/ttf'};
+}
+function ensureCustomFontFace(){
+  if(!siteSettings.customFontData) return;
+  let styleEl=document.getElementById('customFontFace');
+  if(!styleEl){ styleEl=document.createElement('style'); styleEl.id='customFontFace'; document.head.appendChild(styleEl); }
+  styleEl.textContent=`@font-face{font-family:'NarvinCustomFont';src:url(${siteSettings.customFontData}) format('${siteSettings.customFontFormat||'truetype'}');font-weight:normal;font-style:normal;font-display:swap;}`;
+}
+function loadFont(fontKey){
+  if(fontKey==='custom' && siteSettings.customFontData){
+    ensureCustomFontFace();
+    document.documentElement.style.setProperty('--font-family',"'NarvinCustomFont'");
+    return;
+  }
+  const f=fontOptions.find(x=>x.key===fontKey)||fontOptions[0];
+  if(!loadedFontLinks[f.key]){
+    const link=document.createElement('link');
+    link.rel='stylesheet'; link.href=f.css;
+    document.head.appendChild(link);
+    loadedFontLinks[f.key]=true;
+  }
+  document.documentElement.style.setProperty('--font-family',f.family);
+}
+
+function applyThemeColors(){
+  themeFields.forEach(f=>{
+    document.documentElement.style.setProperty(f.cssVar,(siteSettings.theme&&siteSettings.theme[f.key])||f.def);
+  });
+}
+
+function applySettings(){
+  ensureCustomFontFace();
+  loadFont(siteSettings.font);
+  applyThemeColors();
+  document.querySelectorAll('#siteLogoImg').forEach(el=>{
+    el.onerror=function(){ el.onerror=null; el.src=generateDefaultLogo(siteSettings.siteName); };
+    el.src=siteSettings.logoUrl||generateDefaultLogo(siteSettings.siteName);
+  });
+  const favicon=document.querySelector('link[rel="icon"]')||document.createElement('link');
+  favicon.rel='icon'; favicon.href=siteSettings.logoUrl||generateDefaultLogo(siteSettings.siteName);
+  if(!favicon.parentNode) document.head.appendChild(favicon);
+
+  const setText=(id,val)=>{const el=document.getElementById(id); if(el) el.textContent=val;};
+  setText('siteNameText',siteSettings.siteName);
+  setText('siteTaglineText',siteSettings.tagline);
+  setText('footerSiteNameText',siteSettings.siteName);
+  setText('heroEyebrowText',siteSettings.heroEyebrow);
+  setText('heroDescText',siteSettings.heroDesc);
+  setText('footerAboutText',siteSettings.footerAbout);
+  setText('footerCopyrightText',siteSettings.footerCopyright);
+  document.title=siteSettings.siteName+' | فروشگاه تخصصی دستگاه‌های پرداخت';
+
+  const heroTitleEl=document.getElementById('heroTitleText');
+  if(heroTitleEl){
+    const parts=siteSettings.heroTitle.split('*');
+    if(parts.length>=3) heroTitleEl.innerHTML=`${parts[0]}<span>${parts[1]}</span>${parts.slice(2).join('*')}`;
+    else heroTitleEl.textContent=siteSettings.heroTitle;
+  }
+
+  document.querySelectorAll('.site-phone-text').forEach(el=>el.textContent=siteSettings.phone);
+  document.querySelectorAll('.site-email-text').forEach(el=>el.textContent=siteSettings.email);
+  document.querySelectorAll('.site-address-text').forEach(el=>el.textContent=siteSettings.address);
+  document.querySelectorAll('.site-hours-text').forEach(el=>el.textContent=siteSettings.hours);
+
+  headerIconFields.forEach(f=>{
+    const iconEl=document.getElementById(f.key);
+    const imgEl=document.getElementById(f.key+'Img');
+    const imgVal=siteSettings[f.key+'Img'];
+    if(imgVal){
+      if(iconEl) iconEl.style.display='none';
+      if(imgEl){ imgEl.src=imgVal; imgEl.style.display='inline-block'; }
+    }else{
+      if(iconEl){ iconEl.style.display=''; iconEl.className='fas '+(siteSettings[f.key]||f.def); }
+      if(imgEl) imgEl.style.display='none';
+    }
+  });
+
+  renderHeroSlider();
+}
+
+/* ---------- Hero slider (front-end) ---------- */
+function renderHeroSlider(){
+  const wrap=document.getElementById('heroSliderWrap'); if(!wrap) return;
+  const slides=siteSettings.heroSlides||[];
+  if(heroSliderTimer){ clearInterval(heroSliderTimer); heroSliderTimer=null; }
+  if(!slides.length){ wrap.style.display='none'; wrap.innerHTML=''; return; }
+  wrap.style.display='block';
+  heroSliderIndex=0;
+  wrap.innerHTML=slides.map((s,i)=>`
+    <div class="hs-slide${i===0?' active':''}" style="background-image:${s.image?`url('${s.image}')`:'linear-gradient(120deg,var(--accent-violet),var(--accent-magenta))'};">
+      <div class="hs-slide-inner" onclick="heroSlideClick(${i})">
+        ${s.title?`<h3>${s.title}</h3>`:''}
+        ${s.desc?`<p>${s.desc}</p>`:''}
+        ${s.btnText?`<button class="btn btn-primary" onclick="event.stopPropagation();heroSlideClick(${i})">${s.btnText}</button>`:''}
+      </div>
+    </div>`).join('')
+    + (slides.length>1?`
+    <button class="hs-arrow prev" onclick="prevHeroSlide()"><i class="fas fa-chevron-right"></i></button>
+    <button class="hs-arrow next" onclick="nextHeroSlide()"><i class="fas fa-chevron-left"></i></button>
+    <div class="hs-dots">${slides.map((s,i)=>`<button class="hs-dot${i===0?' active':''}" onclick="goToHeroSlide(${i})"></button>`).join('')}</div>`:'');
+  if(slides.length>1){
+    heroSliderTimer=setInterval(()=>nextHeroSlide(),5500);
+  }
+}
+function goToHeroSlide(i){
+  const wrap=document.getElementById('heroSliderWrap'); if(!wrap) return;
+  const slideEls=wrap.querySelectorAll('.hs-slide'); const dotEls=wrap.querySelectorAll('.hs-dot');
+  if(!slideEls.length) return;
+  heroSliderIndex=(i+slideEls.length)%slideEls.length;
+  slideEls.forEach((el,idx)=>el.classList.toggle('active',idx===heroSliderIndex));
+  dotEls.forEach((el,idx)=>el.classList.toggle('active',idx===heroSliderIndex));
+}
+function nextHeroSlide(){ goToHeroSlide(heroSliderIndex+1); }
+function prevHeroSlide(){ goToHeroSlide(heroSliderIndex-1); }
+function heroSlideClick(i){
+  const s=(siteSettings.heroSlides||[])[i]; if(!s||!s.btnLink) return;
+  if(s.btnLink.startsWith('#')) document.getElementById(s.btnLink.slice(1))?.scrollIntoView({behavior:'smooth'});
+  else window.open(s.btnLink,'_blank');
+}
+
+function populateSettingsForm(){
+  document.getElementById('stLogoPreview').src=siteSettings.logoUrl||generateDefaultLogo(siteSettings.siteName);
+  document.getElementById('stLogoUrl').value=siteSettings.logoUrl;
+  document.getElementById('stSiteName').value=siteSettings.siteName;
+  document.getElementById('stTagline').value=siteSettings.tagline;
+  document.getElementById('stHeroEyebrow').value=siteSettings.heroEyebrow;
+  document.getElementById('stHeroTitle').value=siteSettings.heroTitle;
+  document.getElementById('stHeroDesc').value=siteSettings.heroDesc;
+  document.getElementById('stPhone').value=siteSettings.phone;
+  document.getElementById('stEmail').value=siteSettings.email;
+  document.getElementById('stAddress').value=siteSettings.address;
+  document.getElementById('stHours').value=siteSettings.hours;
+  document.getElementById('stFooterAbout').value=siteSettings.footerAbout;
+  document.getElementById('stFooterCopyright').value=siteSettings.footerCopyright;
+  renderFontOptions();
+  renderHeaderIconsGrid();
+  renderThemePresets();
+  renderColorFields();
+  document.getElementById('customFontNameLabel').textContent=siteSettings.customFontName?('فونت فعلی: '+siteSettings.customFontName):'فونتی آپلود نشده';
+  draftHeroSlides=JSON.parse(JSON.stringify(siteSettings.heroSlides||[]));
+  renderHeroSlidesEditor();
+}
+function renderHeaderIconsGrid(){
+  const grid=document.getElementById('headerIconsGrid'); if(!grid) return;
+  grid.innerHTML='';
+  headerIconFields.forEach(f=>{
+    const wrap=document.createElement('div');
+    wrap.className='form-group';
+    const val=siteSettings[f.key]||f.def;
+    const imgVal=siteSettings[f.key+'Img']||'';
+    wrap.innerHTML=`
+      <label>${f.label}</label>
+      <div class="icon-input-row">
+        <div class="icon-preview-box">
+          ${imgVal?`<img id="stPrev_${f.key}" src="${imgVal}">`:`<i class="fas ${val}" id="stPrev_${f.key}"></i>`}
+        </div>
+        <input class="form-input" id="stIcon_${f.key}" value="${val}" placeholder="${f.def}" ${imgVal?'disabled':''}>
+        <label class="icon-mini-upload">
+          <i class="fas fa-image"></i> آپلود عکس
+          <input type="file" accept="image/*" onchange="handleIconImageUpload(event,'${f.key}')">
+        </label>
+        ${imgVal?`<button type="button" class="icon-clear-btn" onclick="clearIconImage('${f.key}')" title="حذف عکس و بازگشت به آیکون"><i class="fas fa-times"></i></button>`:''}
+      </div>`;
+    grid.appendChild(wrap);
+    const inputEl=wrap.querySelector('#stIcon_'+f.key);
+    inputEl.addEventListener('input',function(){
+      const prev=document.getElementById('stPrev_'+f.key);
+      if(prev && prev.tagName==='I') prev.className='fas '+(this.value.trim()||f.def);
+    });
+  });
+}
+function handleIconImageUpload(e,key){
+  const file=e.target.files[0]; if(!file) return;
+  const reader=new FileReader();
+  reader.onload=function(ev){
+    siteSettings[key+'Img']=ev.target.result;
+    renderHeaderIconsGrid();
+  };
+  reader.readAsDataURL(file);
+}
+function clearIconImage(key){
+  siteSettings[key+'Img']='';
+  renderHeaderIconsGrid();
+}
+function renderFontOptions(){
+  const grid=document.getElementById('fontOptionGrid'); if(!grid) return;
+  grid.innerHTML='';
+  fontOptions.forEach(f=>{
+    const div=document.createElement('div');
+    div.className='font-option'+(siteSettings.font===f.key?' active':'');
+    div.style.fontFamily=f.family+",'Vazirmatn','Tahoma',sans-serif";
+    div.textContent=f.label;
+    div.onclick=()=>{ siteSettings._pendingFont=f.key; loadFont(f.key);
+      grid.querySelectorAll('.font-option').forEach(x=>x.classList.remove('active')); div.classList.add('active'); };
+    grid.appendChild(div);
+  });
+  if(siteSettings.customFontData){
+    const div=document.createElement('div');
+    div.className='font-option'+(siteSettings.font==='custom'?' active':'');
+    div.style.fontFamily="'NarvinCustomFont'";
+    div.textContent=siteSettings.customFontName||'فونت اختصاصی من';
+    div.onclick=()=>{ siteSettings._pendingFont='custom'; loadFont('custom');
+      grid.querySelectorAll('.font-option').forEach(x=>x.classList.remove('active')); div.classList.add('active'); };
+    grid.appendChild(div);
+  }
+}
+function handleCustomFontUpload(e){
+  const file=e.target.files[0]; if(!file) return;
+  const {format}=fontFormatFromName(file.name);
+  const reader=new FileReader();
+  reader.onload=function(ev){
+    siteSettings.customFontData=ev.target.result;
+    siteSettings.customFontFormat=format;
+    siteSettings.customFontName=file.name;
+    siteSettings._pendingFont='custom';
+    ensureCustomFontFace();
+    loadFont('custom');
+    document.getElementById('customFontNameLabel').textContent='فونت فعلی: '+file.name;
+    renderFontOptions();
+    showNotification('فونت آپلود شد؛ برای ثبت نهایی روی «ذخیره همه تنظیمات» بزن');
+  };
+  reader.readAsDataURL(file);
+}
+
+/* ---------- Theme colors (admin) ---------- */
+function renderThemePresets(){
+  const grid=document.getElementById('themePresetGrid'); if(!grid) return;
+  grid.innerHTML='';
+  themePresets.forEach(p=>{
+    const div=document.createElement('div');
+    div.className='theme-preset';
+    const bar=Object.values(p.colors).slice(4,9).map(c=>`<span style="background:${c}"></span>`).join('');
+    div.innerHTML=`<div class="swatch-bar">${bar}</div><div class="preset-label">${p.label}</div>`;
+    div.onclick=()=>applyThemePreset(p.key);
+    grid.appendChild(div);
+  });
+}
+function applyThemePreset(key){
+  const p=themePresets.find(x=>x.key===key); if(!p) return;
+  siteSettings.theme=Object.assign({},siteSettings.theme,p.colors);
+  applyThemeColors();
+  renderColorFields();
+}
+function renderColorFields(){
+  const grid=document.getElementById('colorFieldsGrid'); if(!grid) return;
+  grid.innerHTML='';
+  themeFields.forEach(f=>{
+    const val=(siteSettings.theme&&siteSettings.theme[f.key])||f.def;
+    const div=document.createElement('div');
+    div.className='color-field';
+    div.innerHTML=`
+      <input type="color" id="clr_${f.key}" value="${val}">
+      <span class="cf-label">${f.label}</span>
+      <input class="cf-hex" id="clrHex_${f.key}" value="${val}">`;
+    grid.appendChild(div);
+    const colorInput=div.querySelector('#clr_'+f.key);
+    const hexInput=div.querySelector('#clrHex_'+f.key);
+    colorInput.addEventListener('input',function(){
+      hexInput.value=this.value; siteSettings.theme[f.key]=this.value; applyThemeColors();
+    });
+    hexInput.addEventListener('change',function(){
+      let v=this.value.trim(); if(!v.startsWith('#')) v='#'+v;
+      colorInput.value=v; siteSettings.theme[f.key]=v; applyThemeColors();
+    });
+  });
+}
+
+/* ---------- Hero slides (admin) ---------- */
+function renderHeroSlidesEditor(){
+  const list=document.getElementById('heroSlidesList'); if(!list) return;
+  list.innerHTML='';
+  if(!draftHeroSlides.length){
+    list.innerHTML='<p style="font-size:12.5px;color:var(--text-faint);margin-bottom:14px;">هنوز اسلایدی اضافه نکردی. با دکمه پایین یک اسلاید جدید بساز.</p>';
+    return;
+  }
+  draftHeroSlides.forEach((s,i)=>{
+    const card=document.createElement('div');
+    card.className='hero-slide-card';
+    card.innerHTML=`
+      <div class="hsc-top">
+        <img class="hsc-img-preview" src="${s.image||generateDefaultLogo('اسلاید')}">
+        <div class="hsc-fields">
+          <div class="form-group"><label>عنوان اسلاید</label><input class="form-input" value="${(s.title||'').replace(/"/g,'&quot;')}" oninput="draftHeroSlides[${i}].title=this.value"></div>
+          <div class="form-group"><label>توضیح کوتاه</label><textarea class="form-input" oninput="draftHeroSlides[${i}].desc=this.value">${s.desc||''}</textarea></div>
+          <div class="form-group"><label>متن دکمه</label><input class="form-input" value="${(s.btnText||'').replace(/"/g,'&quot;')}" oninput="draftHeroSlides[${i}].btnText=this.value"></div>
+          <div class="form-group"><label>لینک دکمه (مثلا https://... یا #productsGrid)</label><input class="form-input" value="${(s.btnLink||'').replace(/"/g,'&quot;')}" oninput="draftHeroSlides[${i}].btnLink=this.value"></div>
+        </div>
+      </div>
+      <div class="hsc-actions">
+        <label class="icon-mini-upload"><i class="fas fa-image"></i> آپلود عکس اسلاید
+          <input type="file" accept="image/*" onchange="handleHeroSlideImage(event,${i})">
+        </label>
+        <button type="button" onclick="moveHeroSlide(${i},-1)"><i class="fas fa-arrow-up"></i> بالا</button>
+        <button type="button" onclick="moveHeroSlide(${i},1)"><i class="fas fa-arrow-down"></i> پایین</button>
+        <button type="button" class="danger" onclick="removeHeroSlide(${i})"><i class="fas fa-trash"></i> حذف اسلاید</button>
+      </div>`;
+    list.appendChild(card);
+  });
+}
+function addHeroSlide(){
+  draftHeroSlides.push({image:'',title:'',desc:'',btnText:'',btnLink:''});
+  renderHeroSlidesEditor();
+}
+function removeHeroSlide(i){
+  draftHeroSlides.splice(i,1);
+  renderHeroSlidesEditor();
+}
+function moveHeroSlide(i,dir){
+  const j=i+dir; if(j<0||j>=draftHeroSlides.length) return;
+  const tmp=draftHeroSlides[i]; draftHeroSlides[i]=draftHeroSlides[j]; draftHeroSlides[j]=tmp;
+  renderHeroSlidesEditor();
+}
+function handleHeroSlideImage(e,i){
+  const file=e.target.files[0]; if(!file) return;
+  const reader=new FileReader();
+  reader.onload=function(ev){
+    draftHeroSlides[i].image=ev.target.result;
+    renderHeroSlidesEditor();
+  };
+  reader.readAsDataURL(file);
+}
+
+function handleLogoUpload(e){
+  const file=e.target.files[0]; if(!file) return;
+  const reader=new FileReader();
+  reader.onload=function(ev){
+    document.getElementById('stLogoPreview').src=ev.target.result;
+    document.getElementById('stLogoUrl').value=ev.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+function saveSiteSettings(){
+  siteSettings.logoUrl=document.getElementById('stLogoUrl').value.trim()||defaultSettings.logoUrl;
+  siteSettings.siteName=document.getElementById('stSiteName').value.trim()||defaultSettings.siteName;
+  siteSettings.tagline=document.getElementById('stTagline').value.trim();
+  siteSettings.heroEyebrow=document.getElementById('stHeroEyebrow').value.trim();
+  siteSettings.heroTitle=document.getElementById('stHeroTitle').value.trim()||defaultSettings.heroTitle;
+  siteSettings.heroDesc=document.getElementById('stHeroDesc').value.trim();
+  siteSettings.phone=document.getElementById('stPhone').value.trim();
+  siteSettings.email=document.getElementById('stEmail').value.trim();
+  siteSettings.address=document.getElementById('stAddress').value.trim();
+  siteSettings.hours=document.getElementById('stHours').value.trim();
+  siteSettings.footerAbout=document.getElementById('stFooterAbout').value.trim();
+  siteSettings.footerCopyright=document.getElementById('stFooterCopyright').value.trim();
+  headerIconFields.forEach(f=>{
+    const el=document.getElementById('stIcon_'+f.key);
+    if(el && !siteSettings[f.key+'Img']) siteSettings[f.key]=el.value.trim()||f.def;
+  });
+  if(siteSettings._pendingFont){ siteSettings.font=siteSettings._pendingFont; delete siteSettings._pendingFont; }
+  siteSettings.heroSlides=JSON.parse(JSON.stringify(draftHeroSlides)).filter(s=>s.image||s.title||s.desc);
+  localStorage.setItem('narvin_settings',JSON.stringify(siteSettings));
+  applySettings();
+  showNotification('تنظیمات سایت با موفقیت ذخیره شد');
+}
+function resetSiteSettings(){
+  if(!confirm('همه تنظیمات سایت به حالت پیش‌فرض برمی‌گردد. ادامه می‌دهید؟')) return;
+  siteSettings=Object.assign({},defaultSettings);
+  siteSettings.theme=defaultThemeColors();
+  siteSettings.heroSlides=[];
+  draftHeroSlides=[];
+  localStorage.removeItem('narvin_settings');
+  applySettings();
+  populateSettingsForm();
+  showNotification('تنظیمات به حالت پیش‌فرض بازگشت');
+}
+
+/* ==================== تولید محصولات نمونه ==================== */
+function generateProducts(){
+  const products=[];
+  const brands=['ناروین','پی‌آی‌ام','سامسونگ','ایپس','هایپرکام','دینگتنگ','نیوکام','یولیان'];
+  const models=['T1 Pro','S90','9000','X200','Z500','N300','Mega','Lite','Pro Max','Ultra'];
+  for(let i=1;i<=50;i++){
+    const catKeys=siteCategories.map(c=>c.key);
+    const cat=catKeys[Math.floor(Math.random()*catKeys.length)];
+    const brand=brands[Math.floor(Math.random()*brands.length)];
+    const model=models[Math.floor(Math.random()*models.length)];
+    const basePrice=Math.floor(Math.random()*50000000)+1000000;
+    const discount=Math.random()>.7?Math.floor(Math.random()*40)+10:0;
+    const finalPrice=discount>0?basePrice-(basePrice*discount/100):basePrice;
+    const image=getProductImage(cat);
+    products.push({
+      id:i,
+      name:`${brand} ${model} ${getCategorySuffix(cat)}`,
+      price:finalPrice.toLocaleString('fa'),
+      oldPrice:discount>0?basePrice.toLocaleString('fa'):null,
+      category:cat, brand, model,
+      rating:(Math.random()*1+4).toFixed(1),
+      reviews:Math.floor(Math.random()*100),
+      description:`دستگاه ${productCategories[cat]} حرفه‌ای با کیفیت بالا، ساخته‌شده برای کسب‌وکارهای پرتراکنش. این محصول با استانداردهای روز دنیا مطابقت دارد و پشتیبانی کامل ناروین پوز را همراه خود دارد.`,
+      features:[getRandomFeature(),getRandomFeature(),getRandomFeature(),getRandomFeature()],
+      specs:getProductSpecs(cat),
+      badge:discount>0?`${discount}% تخفیف`:(i<=10?'جدید':null),
+      inStock:Math.random()>.1,
+      warranty:'۱۸ ماه',
+      image, gallery:[image,image,image]
+    });
+  }
+  return products;
+}
+function getCategorySuffix(c){return {cashless:'کش لس',atm:'ATM',pos:'پوز',accessories:'لوازم جانبی',repair:'تعمیرات',new:'جدید',discount:'تخفیف‌دار'}[c]||(productCategories[c]||'');}
+function getRandomFeature(){const f=['پردازنده قدرتمند','صفحه‌نمایش لمسی','اتصال WiFi و 4G','چاپگر حرارتی','باتری قدرتمند','پشتیبانی از تمام کارت‌ها','گزارش‌گیری پیشرفته','امنیت بالا','طراحی زیبا','وزن سبک'];return f[Math.floor(Math.random()*f.length)];}
+function getProductSpecs(cat){
+  return {
+    'پردازنده':'چهار هسته‌ای ۱.۲ گیگاهرتز',
+    'حافظه':'۵۱۲ مگابایت رم / ۴ گیگابایت حافظه داخلی',
+    'اتصال':'WiFi، ۴G، بلوتوث',
+    'باتری': cat==='pos'||cat==='cashless' ? '۲۰۰۰ میلی‌آمپر ساعت' : 'اتصال دائم به برق',
+    'ابعاد':'۱۴۰×۷۰×۱۵ میلی‌متر',
+    'گارانتی':'۱۸ ماه شرکتی'
+  };
+}
+function getProductImage(cat){
+  const images={
+    cashless:'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80',
+    atm:'https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80',
+    pos:'https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80',
+    accessories:'https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80'
+  };
+  return images[cat]||images.cashless;
+}
+
+/* ==================== بارگذاری اولیه ==================== */
+document.addEventListener('DOMContentLoaded',function(){
+  applySettings();
+  renderCategoriesBar();
+  renderCategorySelectOptions();
+  if(!localStorage.getItem('narvin_products')){
+    allProducts=generateProducts();
+    localStorage.setItem('narvin_products',JSON.stringify(allProducts));
+  }else{
+    allProducts=JSON.parse(localStorage.getItem('narvin_products'));
+  }
+  createFloatingCircles();
+  loadAllProducts();
+  updateCartCount();
+  updateCompareCount();
+  document.getElementById('heroProductCount').textContent=allProducts.length.toLocaleString('fa')+'+';
+  if(isAdminLoggedIn) document.getElementById('adminBtn').style.display='flex';
+  document.getElementById('searchInput').addEventListener('input',handleSearch);
+  initRatingInput();
+  initScrollReveal();
+});
+
+function createFloatingCircles(){
+  const c=document.getElementById('floatingCircles');
+  for(let i=0;i<14;i++){
+    const el=document.createElement('div');
+    el.className='float-circle';
+    const s=Math.random()*50+18;
+    el.style.width=s+'px'; el.style.height=s+'px';
+    el.style.right=Math.random()*100+'%'; el.style.top=Math.random()*100+'%';
+    el.style.animationDelay=Math.random()*5+'s';
+    el.style.animationDuration=Math.random()*10+12+'s';
+    c.appendChild(el);
+  }
+}
+function initScrollReveal(){
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target);}});
+  },{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+}
+function refreshReveal(){
+  document.querySelectorAll('.reveal:not(.in)').forEach(el=>el.classList.add('in'));
+  initScrollReveal();
+}
+
+/* ==================== مسیریابی صفحات ==================== */
+function showPage(pageId){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const target=document.getElementById(pageId+'Page');
+  if(target) target.classList.add('active');
+  document.querySelectorAll('.category-btn').forEach(b=>b.classList.remove('active'));
+  const navBtn=document.querySelector(`.category-btn[data-cat="${pageId}"]`);
+  if(navBtn) navBtn.classList.add('active');
+
+  if(pageId==='home'){ loadAllProducts(); document.querySelector('.category-btn[data-cat="home"]').classList.add('active'); }
+  if(pageId==='cart') loadCart();
+  if(pageId==='account') renderAccountPage();
+  if(pageId==='admin'){
+    if(!isAdminLoggedIn){ showPage('home'); showLoginModal(); return; }
+    refreshAdminData();
+  }
+  currentPage=pageId;
+  window.scrollTo({top:0,behavior:'smooth'});
+  setTimeout(refreshReveal,60);
+}
+
+function showCategory(categoryId){
+  showPage('category');
+  document.querySelectorAll('.category-btn').forEach(b=>b.classList.remove('active'));
+  const navBtn=document.querySelector(`.category-btn[data-cat="${categoryId}"]`);
+  if(navBtn) navBtn.classList.add('active');
+  currentCategory=categoryId;
+  document.getElementById('categoryPageTitle').innerHTML=`<i class="fas fa-th"></i> ${productCategories[categoryId]||'دسته‌بندی'}`;
+  loadCategoryProducts(categoryId);
+}
+
+/* ==================== بارگذاری محصولات ==================== */
+function loadAllProducts(){
+  const c=document.getElementById('productsGrid'); c.innerHTML='';
+  allProducts.forEach(p=>c.appendChild(createProductCard(p)));
+}
+function loadCategoryProducts(categoryId){
+  const c=document.getElementById('categoryProductsGrid'); c.innerHTML='';
+  const filtered=allProducts.filter(p=>
+    categoryId==='new'?p.badge==='جدید':
+    categoryId==='discount'?p.oldPrice!==null:
+    p.category===categoryId
+  );
+  if(filtered.length===0){
+    c.innerHTML=`<div class="empty-state" style="grid-column:1/-1;"><i class="fas fa-box-open"></i><h3>محصولی در این دسته یافت نشد</h3></div>`;
+    return;
+  }
+  filtered.forEach(p=>c.appendChild(createProductCard(p)));
+}
+function createProductCard(product){
+  const card=document.createElement('div');
+  card.className='product-card reveal';
+  card.dataset.id=product.id;
+  const isInCompare=compareList.includes(product.id);
+  card.innerHTML=`
+    ${product.badge?`<div class="product-badge">${product.badge}</div>`:''}
+    <img src="${product.image}" alt="${product.name}" class="product-image" onclick="showProductDetails(${product.id})">
+    <div class="product-title" onclick="showProductDetails(${product.id})">${product.name}</div>
+    <div class="product-rating">${getRatingStars(product.rating)}<span>(${product.reviews})</span></div>
+    <div class="product-price">${product.price} تومان ${product.oldPrice?`<span class="old-price">${product.oldPrice} تومان</span>`:''}</div>
+    <div class="product-actions">
+      <button class="action-btn btn-buy" onclick="addToCart(${product.id})"><i class="fas fa-cart-plus"></i> خرید</button>
+      <button class="action-btn btn-compare ${isInCompare?'active':''}" onclick="toggleCompare(${product.id})"><i class="fas fa-balance-scale"></i></button>
+      <button class="action-btn btn-details" onclick="showProductDetails(${product.id})"><i class="fas fa-info-circle"></i></button>
+    </div>`;
+  return card;
+}
+function getRatingStars(rating){
+  let s=''; const full=Math.floor(rating); const half=rating%1>=.5;
+  for(let i=0;i<full;i++) s+='<i class="fas fa-star"></i>';
+  if(half) s+='<i class="fas fa-star-half-alt"></i>';
+  for(let i=0;i<5-full-(half?1:0);i++) s+='<i class="far fa-star"></i>';
+  return s;
+}
+
+/* ==================== جزئیات محصول (صفحه جدا) ==================== */
+function showProductDetails(productId){
+  const product=allProducts.find(p=>p.id===productId);
+  if(!product) return;
+  currentProductId=productId; currentDetailQty=1;
+  showPage('productDetail');
+
+  document.getElementById('detailBreadcrumbCat').textContent=productCategories[product.category]||'محصول';
+  document.getElementById('detailBreadcrumbName').textContent=product.name;
+  document.getElementById('detailCategoryTag').textContent=productCategories[product.category]||'';
+  document.getElementById('detailTitle').textContent=product.name;
+  document.getElementById('detailRating').innerHTML=`${getRatingStars(product.rating)} <span style="color:var(--text-faint);">(${product.reviews} نظر)</span>`;
+  document.getElementById('detailPrice').textContent=product.price+' تومان';
+  document.getElementById('detailOldPrice').textContent=product.oldPrice?product.oldPrice+' تومان':'';
+  document.getElementById('detailDescription').textContent=product.description;
+  document.getElementById('detailQty').textContent=(1).toLocaleString('fa');
+  document.getElementById('detailMainImage').src=product.image;
+
+  const thumbs=document.getElementById('detailThumbs'); thumbs.innerHTML='';
+  (product.gallery||[product.image]).forEach((img,i)=>{
+    const t=document.createElement('img');
+    t.src=img; t.className='detail-thumb'+(i===0?' active':'');
+    t.onclick=()=>{document.getElementById('detailMainImage').src=img;
+      thumbs.querySelectorAll('.detail-thumb').forEach(x=>x.classList.remove('active')); t.classList.add('active');};
+    thumbs.appendChild(t);
+  });
+
+  const specsTable=document.getElementById('detailSpecs'); specsTable.innerHTML='';
+  Object.entries(product.specs||{}).forEach(([k,v])=>{
+    specsTable.innerHTML+=`<tr><td>${k}</td><td>${v}</td></tr>`;
+  });
+
+  refreshDetailCompareBtn();
+  loadProductComments(productId);
+  setTimeout(refreshReveal,60);
+}
+function changeDetailQty(delta){
+  currentDetailQty=Math.max(1,currentDetailQty+delta);
+  document.getElementById('detailQty').textContent=currentDetailQty.toLocaleString('fa');
+}
+function addDetailToCart(){
+  for(let i=0;i<currentDetailQty;i++) addToCart(currentProductId,true);
+  showNotification('محصول با موفقیت به سبد خرید اضافه شد');
+}
+function refreshDetailCompareBtn(){
+  const btn=document.getElementById('detailCompareBtn');
+  if(btn) btn.classList.toggle('active',compareList.includes(currentProductId));
+}
+
+/* ==================== نظرات ==================== */
+function initRatingInput(){
+  document.querySelectorAll('#commentRating i').forEach(star=>{
+    star.addEventListener('click',()=>{
+      selectedCommentRating=parseInt(star.dataset.rating);
+      document.querySelectorAll('#commentRating i').forEach(s=>{
+        s.className=parseInt(s.dataset.rating)<=selectedCommentRating?'fas fa-star':'far fa-star';
+      });
+    });
+  });
+}
+function loadProductComments(productId){
+  const container=document.getElementById('productComments');
+  container.innerHTML=`
+    <div class="comment-item">
+      <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
+        <div style="font-weight:bold;">کاربر ناروین</div><div class="product-rating">${getRatingStars(5)}</div>
+      </div>
+      <p style="color:var(--text-dim);">محصول بسیار با کیفیتی بود. گارانتی عالی و پشتیبانی خوبی دارن.</p>
+      <div style="font-size:12px;color:var(--text-faint);margin-top:8px;">۲ روز پیش</div>
+    </div>
+    <div class="comment-item">
+      <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
+        <div style="font-weight:bold;">علی محمدی</div><div class="product-rating">${getRatingStars(4.5)}</div>
+      </div>
+      <p style="color:var(--text-dim);">سرعت دستگاه عالیه. فقط کابل شارژ کمی ضعیفه.</p>
+      <div style="font-size:12px;color:var(--text-faint);margin-top:8px;">۱ هفته پیش</div>
+    </div>`;
+}
+function submitComment(){
+  const text=document.getElementById('commentText').value;
+  if(!text.trim()){ showNotification('لطفاً نظر خود را وارد کنید','error'); return; }
+  showNotification('نظر شما با موفقیت ثبت شد');
+  document.getElementById('commentText').value='';
+  loadProductComments(currentProductId);
+}
+
+/* ==================== سبد خرید ==================== */
+function addToCart(productId,silent){
+  const product=allProducts.find(p=>p.id===productId);
+  if(!product) return;
+  const existing=cart.find(i=>i.id===productId);
+  if(existing) existing.quantity+=1;
+  else cart.push({id:productId,name:product.name,price:product.price,image:product.image,quantity:1});
+  localStorage.setItem('narvin_cart',JSON.stringify(cart));
+  updateCartCount();
+  if(!silent) showNotification(`"${product.name}" به سبد خرید اضافه شد`);
+  if(currentPage==='cart') loadCart();
+}
+function updateCartCount(){
+  document.getElementById('cartCount').textContent=cart.reduce((t,i)=>t+i.quantity,0).toLocaleString('fa');
+}
+function loadCart(){
+  const container=document.getElementById('cartItems');
+  container.innerHTML='';
+  if(cart.length===0){
+    container.innerHTML=`<div class="empty-state"><i class="fas fa-shopping-cart"></i><h3>سبد خرید شما خالی است</h3><p>محصولی را به سبد خرید اضافه کنید</p></div>`;
+    document.getElementById('cartTotalPrice').textContent='۰ تومان';
+    document.getElementById('cartItemsCount').textContent='۰';
+    return;
+  }
+  let total=0, count=0;
+  cart.forEach((item,index)=>{
+    const priceNum=parseInt(item.price.replace(/,/g,''));
+    total+=priceNum*item.quantity; count+=item.quantity;
+    const div=document.createElement('div');
+    div.className='cart-item';
+    div.innerHTML=`
+      <img src="${item.image}" alt="${item.name}">
+      <div class="cart-item-info">
+        <div style="font-weight:bold;margin-bottom:5px;">${item.name}</div>
+        <div style="color:var(--accent-gold);font-weight:bold;">${item.price} تومان</div>
+        <div class="cart-quantity">
+          <button class="quantity-btn" onclick="updateCartItem(${index},-1)"><i class="fas fa-minus"></i></button>
+          <span>${item.quantity.toLocaleString('fa')}</span>
+          <button class="quantity-btn" onclick="updateCartItem(${index},1)"><i class="fas fa-plus"></i></button>
+        </div>
+      </div>
+      <button class="icon-btn" onclick="removeFromCart(${index})"><i class="fas fa-trash" style="color:var(--accent-red);"></i></button>`;
+    container.appendChild(div);
+  });
+  document.getElementById('cartTotalPrice').textContent=total.toLocaleString('fa')+' تومان';
+  document.getElementById('cartItemsCount').textContent=count.toLocaleString('fa');
+
+  if(currentCustomer){
+    document.getElementById('checkoutFirstName').value=currentCustomer.firstName;
+    document.getElementById('checkoutLastName').value=currentCustomer.lastName;
+    document.getElementById('checkoutPhone').value=currentCustomer.phone;
+  }
+}
+function updateCartItem(index,change){
+  cart[index].quantity+=change;
+  if(cart[index].quantity<=0){ cart.splice(index,1); showNotification('محصول از سبد خرید حذف شد','error'); }
+  localStorage.setItem('narvin_cart',JSON.stringify(cart));
+  updateCartCount(); loadCart();
+}
+function removeFromCart(index){
+  cart.splice(index,1);
+  localStorage.setItem('narvin_cart',JSON.stringify(cart));
+  updateCartCount(); loadCart();
+  showNotification('محصول از سبد خرید حذف شد','error');
+}
+
+/* ==================== مقایسه محصولات ==================== */
+function toggleCompare(productId){
+  const idx=compareList.indexOf(productId);
+  if(idx===-1){
+    if(compareList.length>=4){ showNotification('حداکثر ۴ محصول قابل مقایسه است','error'); return; }
+    compareList.push(productId);
+  }else compareList.splice(idx,1);
+  localStorage.setItem('narvin_compare',JSON.stringify(compareList));
+  updateCompareCount(); updateProductCards(); refreshDetailCompareBtn();
+}
+function updateCompareCount(){
+  document.getElementById('compareCount').textContent=compareList.length.toLocaleString('fa');
+  const sel=document.getElementById('selectedForCompare');
+  if(sel) sel.textContent=`${compareList.length.toLocaleString('fa')} محصول انتخاب شده`;
+}
+function updateProductCards(){
+  document.querySelectorAll('.product-card').forEach(card=>{
+    const id=parseInt(card.dataset.id);
+    const btn=card.querySelector('.btn-compare');
+    if(btn) btn.classList.toggle('active',compareList.includes(id));
+  });
+}
+function showCompareModal(){
+  if(compareList.length<2){ showNotification('حداقل ۲ محصول برای مقایسه انتخاب کنید','error'); return; }
+  const products=allProducts.filter(p=>compareList.includes(p.id));
+  document.getElementById('compareContent').innerHTML=`
+    <table class="compare-table">
+      <thead><tr><th>ویژگی</th>${products.map(p=>`<th>${p.name}</th>`).join('')}</tr></thead>
+      <tbody>
+        <tr><td>قیمت</td>${products.map(p=>`<td>${p.price} تومان</td>`).join('')}</tr>
+        <tr><td>برند</td>${products.map(p=>`<td>${p.brand}</td>`).join('')}</tr>
+        <tr><td>امتیاز</td>${products.map(p=>`<td>${getRatingStars(p.rating)} (${p.rating})</td>`).join('')}</tr>
+        <tr><td>گارانتی</td>${products.map(p=>`<td>${p.warranty}</td>`).join('')}</tr>
+        <tr><td>موجودی</td>${products.map(p=>`<td>${p.inStock?'✅ موجود':'⛔ ناموجود'}</td>`).join('')}</tr>
+      </tbody>
+    </table>
+    <div style="margin-top:20px;display:flex;gap:10px;">
+      <button class="btn btn-danger" onclick="clearCompare()"><i class="fas fa-trash"></i> پاک کردن مقایسه</button>
+      <button class="btn btn-ghost" onclick="closeModal()"><i class="fas fa-times"></i> بستن</button>
+    </div>`;
+  document.getElementById('compareModal').style.display='flex';
+}
+function clearCompare(){
+  compareList=[];
+  localStorage.setItem('narvin_compare',JSON.stringify(compareList));
+  updateCompareCount(); updateProductCards(); closeModal();
+  showNotification('لیست مقایسه پاک شد');
+}
+
+/* ==================== پرداخت ==================== */
+function selectPayment(method,btn){
+  selectedPayment=method;
+  document.querySelectorAll('.payment-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function processPayment(){
+  if(cart.length===0){ showNotification('سبد خرید شما خالی است','error'); return; }
+  const firstName=document.getElementById('checkoutFirstName').value.trim();
+  const lastName=document.getElementById('checkoutLastName').value.trim();
+  const phone=document.getElementById('checkoutPhone').value.trim();
+  if(!firstName||!lastName||!phone){ showNotification('لطفاً اطلاعات گیرنده را کامل کنید','error'); return; }
+  if(!/^09\d{9}$/.test(phone)){ showNotification('شماره موبایل معتبر وارد کنید (مثال: 09121234567)','error'); return; }
+  if(!selectedPayment){ showNotification('لطفاً روش پرداخت را انتخاب کنید','error'); return; }
+
+  registerOrUpdateCustomer(firstName,lastName,phone);
+
+  const total=cart.reduce((sum,item)=>sum+parseInt(item.price.replace(/,/g,''))*item.quantity,0);
+  showNotification(`در حال اتصال به درگاه پرداخت ${paymentLabel(selectedPayment)}...`);
+
+  setTimeout(()=>{
+    orders.push({
+      id:Date.now(),
+      customerName:`${firstName} ${lastName}`,
+      phone, items:JSON.parse(JSON.stringify(cart)),
+      total, payment:paymentLabel(selectedPayment),
+      date:new Date().toLocaleDateString('fa-IR')
+    });
+    localStorage.setItem('narvin_orders',JSON.stringify(orders));
+    showNotification(`پرداخت موفقیت‌آمیز بود! مبلغ ${total.toLocaleString('fa')} تومان پرداخت شد.`);
+    cart=[]; localStorage.setItem('narvin_cart',JSON.stringify(cart));
+    updateCartCount();
+    showPage('home');
+  },1800);
+}
+function paymentLabel(m){return {zarinpal:'زرین‌پال',mellat:'بانک ملت',saman:'بانک سامان',wallet:'کیف پول سایت'}[m]||m;}
+
+/* ==================== حساب کاربری مشتری ==================== */
+function registerOrUpdateCustomer(firstName,lastName,phone){
+  let existing=customers.find(c=>c.phone===phone);
+  if(existing){ existing.firstName=firstName; existing.lastName=lastName; }
+  else{ existing={firstName,lastName,phone,date:new Date().toLocaleDateString('fa-IR')}; customers.push(existing); }
+  localStorage.setItem('narvin_customers',JSON.stringify(customers));
+  currentCustomer=existing;
+  localStorage.setItem('narvin_current_customer',JSON.stringify(currentCustomer));
+}
+function renderAccountPage(){
+  const el=document.getElementById('accountContent');
+  if(currentCustomer){
+    const myOrders=orders.filter(o=>o.phone===currentCustomer.phone);
+    el.innerHTML=`
+      <div class="profile-card reveal">
+        <div class="profile-avatar">${currentCustomer.firstName.charAt(0)}</div>
+        <h2>${currentCustomer.firstName} ${currentCustomer.lastName}</h2>
+        <p style="color:var(--text-dim);margin-top:6px;"><i class="fas fa-mobile-alt"></i> ${currentCustomer.phone}</p>
+        <p style="color:var(--text-faint);font-size:12.5px;margin-top:6px;">عضو از ${currentCustomer.date}</p>
+        <button class="btn btn-danger" style="margin-top:20px;" onclick="logoutCustomer()"><i class="fas fa-sign-out-alt"></i> خروج از حساب</button>
+      </div>
+      <h3 style="margin:26px 0 14px;"><i class="fas fa-receipt"></i> سفارش‌های من</h3>
+      ${myOrders.length===0?`<div class="empty-state"><i class="fas fa-box-open"></i><p>هنوز سفارشی ثبت نکرده‌اید</p></div>`:
+        myOrders.map(o=>`<div class="order-item"><span>سفارش #${o.id.toString().slice(-5)} - ${o.date}</span><span style="color:var(--accent-gold);font-weight:bold;">${o.total.toLocaleString('fa')} تومان</span></div>`).join('')}
+    `;
+  }else{
+    el.innerHTML=`
+      <div class="profile-card reveal">
+        <div class="profile-avatar"><i class="fas fa-user"></i></div>
+        <h2 style="margin-bottom:6px;">ثبت‌نام مشتری</h2>
+        <p style="color:var(--text-dim);font-size:13.5px;margin-bottom:20px;">برای ثبت سفارش و پیگیری خریدهایتان، اطلاعات خود را وارد کنید.</p>
+        <div style="text-align:right;">
+          <div class="form-group"><label>نام</label><input class="form-input" id="regFirstName" placeholder="مثال: علی"></div>
+          <div class="form-group"><label>نام خانوادگی</label><input class="form-input" id="regLastName" placeholder="مثال: رضایی"></div>
+          <div class="form-group"><label>شماره موبایل</label><input class="form-input" id="regPhone" placeholder="09121234567"></div>
+        </div>
+        <button class="btn btn-primary" style="width:100%;margin-top:8px;" onclick="submitRegistration()"><i class="fas fa-user-plus"></i> ثبت‌نام</button>
+      </div>`;
+  }
+  setTimeout(refreshReveal,60);
+}
+function submitRegistration(){
+  const firstName=document.getElementById('regFirstName').value.trim();
+  const lastName=document.getElementById('regLastName').value.trim();
+  const phone=document.getElementById('regPhone').value.trim();
+  if(!firstName||!lastName){ showNotification('لطفاً نام و نام خانوادگی را وارد کنید','error'); return; }
+  if(!/^09\d{9}$/.test(phone)){ showNotification('شماره موبایل معتبر وارد کنید (مثال: 09121234567)','error'); return; }
+  registerOrUpdateCustomer(firstName,lastName,phone);
+  showNotification('ثبت‌نام با موفقیت انجام شد. خوش آمدید!');
+  renderAccountPage();
+}
+function logoutCustomer(){
+  currentCustomer=null;
+  localStorage.removeItem('narvin_current_customer');
+  showNotification('از حساب کاربری خارج شدید');
+  renderAccountPage();
+}
+
+/* ==================== جستجو ==================== */
+function handleSearch(){
+  const q=document.getElementById('searchInput').value.toLowerCase().trim();
+  const results=document.getElementById('searchResults');
+  if(q.length<2){ results.style.display='none'; return; }
+  const filtered=allProducts.filter(p=>p.name.toLowerCase().includes(q)||p.brand.toLowerCase().includes(q)||p.description.toLowerCase().includes(q));
+  if(filtered.length===0){ results.innerHTML='<div class="search-item">نتیجه‌ای یافت نشد</div>'; results.style.display='block'; return; }
+  results.innerHTML=filtered.slice(0,8).map(p=>`
+    <div class="search-item" onclick="showProductDetails(${p.id}); document.getElementById('searchResults').style.display='none';">
+      <div style="display:flex;align-items:center;gap:10px;">
+        <img src="${p.image}" style="width:38px;height:38px;border-radius:8px;object-fit:contain;background:rgba(255,255,255,.05);">
+        <div><div style="font-weight:bold;font-size:13.5px;">${p.name}</div><div style="font-size:12px;color:var(--text-faint);">${p.price} تومان</div></div>
+      </div>
+    </div>`).join('');
+  results.style.display='block';
+}
+function searchProducts(){
+  const q=document.getElementById('searchInput').value;
+  if(!q.trim()) return;
+  showPage('home');
+  const filtered=allProducts.filter(p=>p.name.toLowerCase().includes(q.toLowerCase())||p.brand.toLowerCase().includes(q.toLowerCase()));
+  const container=document.getElementById('productsGrid'); container.innerHTML='';
+  if(filtered.length===0){
+    container.innerHTML=`<div class="empty-state" style="grid-column:1/-1;"><i class="fas fa-search"></i><h3>محصولی یافت نشد</h3></div>`;
+  }else filtered.forEach(p=>container.appendChild(createProductCard(p)));
+  document.getElementById('searchResults').style.display='none';
+}
+
+/* ==================== پشتیبانی ==================== */
+function sendEmail(){
+  const subject=encodeURIComponent('پشتیبانی ناروین پوز - درخواست کمک');
+  const body=encodeURIComponent('با سلام\n\nلطفاً در مورد موضوع زیر کمکم کنید:\n\n');
+  window.location.href=`mailto:support@narvinpos.com?subject=${subject}&body=${body}`;
+}
+
+/* ==================== سیستم ادمین ==================== */
+function showLoginModal(){ document.getElementById('loginModal').style.display='flex'; }
+function loginAdmin(){
+  const u=document.getElementById('loginUsername').value;
+  const p=document.getElementById('loginPassword').value;
+  if(u==='admin'&&p==='123456'){
+    isAdminLoggedIn=true;
+    localStorage.setItem('narvin_admin','true');
+    document.getElementById('adminBtn').style.display='flex';
+    closeModal(); showPage('admin');
+    showNotification('ورود موفق! به پنل مدیریت خوش آمدید');
+  }else showNotification('نام کاربری یا رمز عبور اشتباه است','error');
+}
+function logoutAdmin(){
+  isAdminLoggedIn=false;
+  localStorage.removeItem('narvin_admin');
+  document.getElementById('adminBtn').style.display='none';
+  showPage('home');
+  showNotification('از پنل مدیریت خارج شدید');
+}
+function showAdminTab(tab){
+  document.querySelectorAll('.admin-tab-btn').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));
+  document.querySelectorAll('.admin-tab-content').forEach(c=>c.style.display='none');
+  document.getElementById('adminTab'+tab.charAt(0).toUpperCase()+tab.slice(1)).style.display='block';
+  if(tab==='settings') populateSettingsForm();
+  if(tab==='categories') renderAdminCategoriesList();
+}
+function refreshAdminData(){
+  document.getElementById('adminProductsCount').textContent=allProducts.length.toLocaleString('fa');
+  document.getElementById('adminUsersCount').textContent=customers.length.toLocaleString('fa');
+  document.getElementById('adminOrdersCount').textContent=orders.length.toLocaleString('fa');
+  const revenue=orders.reduce((s,o)=>s+o.total,0);
+  document.getElementById('adminRevenue').textContent=revenue.toLocaleString('fa');
+
+  renderAdminProductsList();
+  renderAdminCustomers();
+  renderAdminOrders();
+}
+function renderAdminProductsList(){
+  const list=document.getElementById('adminProductsList'); list.innerHTML='';
+  if(allProducts.length===0){ list.innerHTML=`<div class="empty-state"><i class="fas fa-box-open"></i><p>محصولی ثبت نشده</p></div>`; return; }
+  allProducts.forEach(p=>{
+    const row=document.createElement('div');
+    row.className='admin-product-row';
+    row.innerHTML=`
+      <img src="${p.image}" alt="${p.name}">
+      <div class="info">
+        <div style="font-weight:bold;">${p.name}</div>
+        <div style="color:var(--accent-gold);font-size:13px;">${p.price} تومان</div>
+      </div>
+      <button class="btn btn-ghost" onclick="showProductForm(${p.id})"><i class="fas fa-edit"></i> ویرایش</button>
+      <button class="btn btn-danger" onclick="deleteProduct(${p.id})"><i class="fas fa-trash"></i> حذف</button>`;
+    list.appendChild(row);
+  });
+}
+function renderAdminCustomers(){
+  const tbody=document.getElementById('adminCustomersTable');
+  tbody.innerHTML=customers.length===0?`<tr><td colspan="3">مشتری‌ای ثبت‌نام نکرده است</td></tr>`:
+    customers.map(c=>`<tr><td>${c.firstName} ${c.lastName}</td><td>${c.phone}</td><td>${c.date}</td></tr>`).join('');
+}
+function renderAdminOrders(){
+  const tbody=document.getElementById('adminOrdersTable');
+  tbody.innerHTML=orders.length===0?`<tr><td colspan="5">سفارشی ثبت نشده است</td></tr>`:
+    orders.slice().reverse().map(o=>`<tr><td>${o.customerName}</td><td>${o.phone}</td><td>${o.total.toLocaleString('fa')} تومان</td><td>${o.payment}</td><td>${o.date}</td></tr>`).join('');
+}
+
+/* ---- افزودن / ویرایش محصول ---- */
+function showProductForm(productId){
+  if(siteCategories.length===0){ showNotification('ابتدا حداقل یک دسته‌بندی از تب «دسته‌بندی‌ها» بسازید','error'); return; }
+  editingProductForm=!!productId;
+  document.getElementById('productFormTitle').innerHTML=editingProductForm?'<i class="fas fa-edit"></i> ویرایش محصول':'<i class="fas fa-box"></i> افزودن محصول جدید';
+  if(productId){
+    const p=allProducts.find(x=>x.id===productId);
+    document.getElementById('pfId').value=p.id;
+    document.getElementById('pfName').value=p.name;
+    document.getElementById('pfBrand').value=p.brand;
+    renderCategorySelectOptions(p.category);
+    document.getElementById('pfPrice').value=p.price.replace(/,/g,'');
+    document.getElementById('pfOldPrice').value=p.oldPrice?p.oldPrice.replace(/,/g,''):'';
+    document.getElementById('pfDescription').value=p.description;
+    document.getElementById('pfFeatures').value=(p.features||[]).join(', ');
+    document.getElementById('pfImage').value=p.image;
+    document.getElementById('pfBadge').value=p.badge||'';
+  }else{
+    ['pfId','pfName','pfBrand','pfPrice','pfOldPrice','pfDescription','pfFeatures','pfImage','pfBadge'].forEach(id=>document.getElementById(id).value='');
+    renderCategorySelectOptions(siteCategories[0].key);
+  }
+  document.getElementById('productFormModal').style.display='flex';
+}
+function saveProductForm(){
+  const id=document.getElementById('pfId').value;
+  const name=document.getElementById('pfName').value.trim();
+  const brand=document.getElementById('pfBrand').value.trim();
+  const category=document.getElementById('pfCategory').value;
+  const priceNum=parseInt(document.getElementById('pfPrice').value);
+  const oldPriceNum=parseInt(document.getElementById('pfOldPrice').value)||null;
+  const description=document.getElementById('pfDescription').value.trim();
+  const features=document.getElementById('pfFeatures').value.split(',').map(s=>s.trim()).filter(Boolean);
+  const image=document.getElementById('pfImage').value.trim()||getProductImage(category);
+  const badge=document.getElementById('pfBadge').value.trim()||null;
+
+  if(!name||!brand||!priceNum){ showNotification('لطفاً فیلدهای ضروری را کامل کنید','error'); return; }
+
+  if(id){
+    const p=allProducts.find(x=>x.id===parseInt(id));
+    Object.assign(p,{name,brand,category,price:priceNum.toLocaleString('fa'),oldPrice:oldPriceNum?oldPriceNum.toLocaleString('fa'):null,description,features,image,badge,gallery:[image,image,image]});
+    showNotification('محصول با موفقیت ویرایش شد');
+  }else{
+    const newId=allProducts.length?Math.max(...allProducts.map(p=>p.id))+1:1;
+    allProducts.push({
+      id:newId,name,brand,model:'',category,price:priceNum.toLocaleString('fa'),
+      oldPrice:oldPriceNum?oldPriceNum.toLocaleString('fa'):null,rating:'5.0',reviews:0,
+      description,features:features.length?features:[getRandomFeature()],specs:getProductSpecs(category),
+      badge,inStock:true,warranty:'۱۸ ماه',image,gallery:[image,image,image]
+    });
+    showNotification('محصول جدید با موفقیت افزوده شد');
+  }
+  localStorage.setItem('narvin_products',JSON.stringify(allProducts));
+  closeModal();
+  refreshAdminData();
+}
+function deleteProduct(productId){
+  if(!confirm('آیا از حذف این محصول مطمئن هستید؟')) return;
+  allProducts=allProducts.filter(p=>p.id!==productId);
+  localStorage.setItem('narvin_products',JSON.stringify(allProducts));
+  showNotification('محصول حذف شد','error');
+  refreshAdminData();
+}
+
+/* ==================== توابع کمکی ==================== */
+function showNotification(message,type='success'){
+  const n=document.createElement('div');
+  n.style.cssText=`position:fixed;top:100px;left:20px;background:${type==='success'?'linear-gradient(120deg,#0fd6a8,#059669)':'linear-gradient(120deg,#fb5678,#e11d48)'};
+    color:#fff;padding:14px 22px;border-radius:12px;z-index:10000;animation:fadeIn .3s ease;
+    box-shadow:0 14px 30px rgba(0,0,0,.35);border-right:4px solid rgba(255,255,255,.6);font-size:13.5px;max-width:320px;`;
+  n.innerHTML=`<i class="fas fa-${type==='success'?'check-circle':'exclamation-circle'}"></i> ${message}`;
+  document.body.appendChild(n);
+  setTimeout(()=>{ n.style.transition='.3s'; n.style.opacity='0'; n.style.transform='translateY(-10px)'; setTimeout(()=>n.remove(),300); },2600);
+}
+function closeModal(){ document.querySelectorAll('.modal-overlay').forEach(m=>m.style.display='none'); }
+document.addEventListener('click',function(e){ if(e.target.classList.contains('modal-overlay')) closeModal(); });
+</script>
+</body>
+</html>
